@@ -112,10 +112,10 @@ export async function loadOpenAtlas(info: DatasetInfo): Promise<Atlas> {
       const hit = cache.get(id);
       if (hit) return hit;
       const ref = byId.get(id);
-      if (!ref) throw new Error(`没有找到词条 ${id}`);
+      if (!ref) throw new Error(`沒有找到詞條 ${id}`);
       await loadChunk(Math.floor(ref.order / idx.chunk));
       const e = cache.get(id);
-      if (!e) throw new Error(`没有找到词条 ${id}`);
+      if (!e) throw new Error(`沒有找到詞條 ${id}`);
       return e;
     },
     img: (ref, size = "full") => (size === "thumb" ? asset(ref, "thumb") : null) ?? asset(ref, "img"),
@@ -192,14 +192,14 @@ export async function loadPrivateAtlas(open: Atlas | null): Promise<Atlas | null
     count: words.length,
     examples: [...entries.values()].reduce((n, e) => n + e.ex.length, 0),
     illustrated: words.filter((w) => w.media & MEDIA.img).length,
-    topics: open?.topics ?? [["thinking", "综合"]],
+    topics: open?.topics ?? [["thinking", "綜合"]],
     cefr: open?.cefr ?? ["A1", "A2", "B1", "B2", "C1", "C2"],
     words,
     byId,
     peek: (id) => entries.get(id),
     entry: async (id) => {
       const e = entries.get(id);
-      if (!e) throw new Error(`没有找到词条 ${id}`);
+      if (!e) throw new Error(`沒有找到詞條 ${id}`);
       return e;
     },
     img: (ref) => pick(ref)?.img ?? null,

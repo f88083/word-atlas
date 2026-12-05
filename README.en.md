@@ -1,21 +1,21 @@
 <div align="center">
 
-<a href="https://0xlei.tech/words/"><img src="docs/assets/cover-v2.jpg" alt="词光 · Word Atlas — an illustrated world of words" width="100%"></a>
+<a href="https://0xlei.tech/words/"><img src="docs/assets/cover-v2.jpg" alt="詞光 · Word Atlas — an illustrated world of words" width="100%"></a>
 
-# Word Atlas · 词光
+# Word Atlas · 詞光
 
 **See the word. Hear it. Make it yours.**
 
 7,298 IELTS words · Original illustrations · UK & US audio · Spaced repetition
 
-[**Try Word Atlas ↗**](https://0xlei.tech/words/)　 /　 [48-second film](docs/assets/launch.mp4)　 /　 [Get the dataset](data/)　 /　 [简体中文](README.md)
+[**Try Word Atlas ↗**](https://0xlei.tech/words/)　 /　 [48-second film](docs/assets/launch.mp4)　 /　 [Get the dataset](data/)　 /　 [繁體中文](README.md)
 
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-17283B?style=flat-square)](LICENSE)
 [![Dataset: CC BY 4.0](https://img.shields.io/badge/Dataset-CC_BY_4.0-AD5038?style=flat-square)](CONTENT_LICENSE.md)
 
 <br>
 
-**The Word Atlas iOS app (词光) is now on the App Store, free: [Download on the App Store](https://apps.apple.com/app/id6827459612)**
+**The Word Atlas iOS app (詞光) is now on the App Store, free: [Download on the App Store](https://apps.apple.com/app/id6827459612)**
 
 [![Follow @yangleiocx3](https://img.shields.io/badge/Follow_me-@yangleiocx3-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yangleiocx3)
 
@@ -135,7 +135,7 @@ Please include the **word ID, reproduction steps and expected result** when repo
 | Scope | License |
 | :--- | :--- |
 | Application code | [MIT](LICENSE) |
-| Vocabulary text, illustrations and word recordings | [CC BY 4.0](CONTENT_LICENSE.md); credit “Word Atlas contributors（词光）” |
+| Vocabulary text, illustrations and word recordings | [CC BY 4.0](CONTENT_LICENSE.md); credit “Word Atlas contributors（詞光）” |
 | Dependencies and fonts | Their respective licenses |
 
 ---

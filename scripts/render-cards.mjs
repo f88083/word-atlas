@@ -41,7 +41,7 @@ body{background:#f3ecdf;color:#1e2640;font-family:-apple-system,"PingFang SC","H
 
 function card({ width, height, cols, rows, title, sub, chips, tile }) {
   const words = pick(cols * rows);
-  return `<!doctype html><html><head><meta charset="utf-8"><style>${base}
+  return `<!doctype html><html lang="zh-TW"><head><meta charset="utf-8"><style>${base}
   body{width:${width}px;height:${height}px;overflow:hidden;position:relative}
   .mosaic{position:absolute;inset:-40px -60px -40px 52%;grid-template-columns:repeat(${cols},${tile}px);grid-auto-rows:${tile}px;transform:rotate(-8deg);transform-origin:center}
   .fade{position:absolute;inset:0;background:linear-gradient(90deg,#f3ecdf 46%,rgba(243,236,223,.0) 66%)}
@@ -57,7 +57,7 @@ function card({ width, height, cols, rows, title, sub, chips, tile }) {
   <div class="mosaic">${words.map((w) => `<figure><img src="${thumb(w[0])}"><figcaption>${w[1]}</figcaption></figure>`).join("")}</div>
   <div class="fade"></div>
   <div class="copy">
-    <div class="brand"><svg width="40" height="40" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14.5" fill="none" stroke="#1e2640" stroke-width="1.5"/><path d="M16 3.5 19 16 16 28.5 13 16Z" fill="#1e2640"/><path d="M16 3.5 19 16H13Z" fill="#c4573a"/><circle cx="16" cy="16" r="1.6" fill="#f3ecdf"/></svg>词光 <small>WORD ATLAS</small></div>
+    <div class="brand"><svg width="40" height="40" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14.5" fill="none" stroke="#1e2640" stroke-width="1.5"/><path d="M16 3.5 19 16 16 28.5 13 16Z" fill="#1e2640"/><path d="M16 3.5 19 16H13Z" fill="#c4573a"/><circle cx="16" cy="16" r="1.6" fill="#f3ecdf"/></svg>詞光 <small>WORD ATLAS</small></div>
     <h1 class="serif">${title}</h1>
     <p class="sub">${sub}</p>
     <div class="chips">${chips.map((c) => `<span>${c}</span>`).join("")}</div>
@@ -81,10 +81,10 @@ const shot = async (html, w, h, out, type = "jpeg") => {
   console.log("wrote", path.relative(root, out));
 };
 
-const title = `一词一画，<br><em>点亮雅思</em>。`;
-const sub = `${fmt(index.count)} 个雅思词，每个都有一幅画<br>${fmt(index.examples)} 条原创例句 · 英美发音 · 免费开源`;
-await shot(card({ width: 1200, height: 630, cols: 6, rows: 7, tile: 150, title, sub, chips: ["无需注册", "手机可用", "CC BY 4.0 词库"] }), 1200, 630, path.join(root, "public/brand/og-card.jpg"));
-await shot(card({ width: 1600, height: 720, cols: 7, rows: 7, tile: 170, title, sub, chips: ["无需注册", "词汇星图", "JSON / CSV 下载"] }), 1600, 720, path.join(root, "docs/assets/banner.jpg"));
+const title = `一詞一畫，<br><em>點亮雅思</em>。`;
+const sub = `${fmt(index.count)} 個雅思詞，每個都有一幅畫<br>${fmt(index.examples)} 條原創例句 · 英美發音 · 免費開源`;
+await shot(card({ width: 1200, height: 630, cols: 6, rows: 7, tile: 150, title, sub, chips: ["無需註冊", "手機可用", "CC BY 4.0 詞庫"] }), 1200, 630, path.join(root, "public/brand/og-card.jpg"));
+await shot(card({ width: 1600, height: 720, cols: 7, rows: 7, tile: 170, title, sub, chips: ["無需註冊", "詞彙星圖", "JSON / CSV 下載"] }), 1600, 720, path.join(root, "docs/assets/banner.jpg"));
 
 // App icon (maskable: artwork kept inside the safe zone).
 await shot(
@@ -98,7 +98,7 @@ await shot(
 // A dense wall of illustrations for README and launch posts.
 const wall = pick(12 * 6, 3);
 await shot(
-  `<!doctype html><html><head><meta charset="utf-8"><style>${base}body{width:1600px;height:820px;padding:24px;overflow:hidden}.mosaic{grid-template-columns:repeat(12,1fr);grid-auto-rows:120px}</style></head><body><div class="mosaic">${wall.map((w) => `<figure><img src="${thumb(w[0])}"><figcaption>${w[1]}</figcaption></figure>`).join("")}</div></body></html>`,
+  `<!doctype html><html lang="zh-TW"><head><meta charset="utf-8"><style>${base}body{width:1600px;height:820px;padding:24px;overflow:hidden}.mosaic{grid-template-columns:repeat(12,1fr);grid-auto-rows:120px}</style></head><body><div class="mosaic">${wall.map((w) => `<figure><img src="${thumb(w[0])}"><figcaption>${w[1]}</figcaption></figure>`).join("")}</div></body></html>`,
   1600,
   820,
   path.join(root, "docs/assets/mosaic.jpg"),

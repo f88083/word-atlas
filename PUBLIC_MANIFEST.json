@@ -1,6 +1,6 @@
 {
-"files": 37811,
-"bytes": 720054946,
+"files": 37884,
+"bytes": 726852773,
 "items": [
 {
 "path": ".github/workflows/check.yml",
@@ -9,18 +9,18 @@
 },
 {
 "path": ".gitignore",
-"bytes": 120,
-"sha256": "13c7e618ca5129d9110b2f15ac0d87118e2fef1f67e22395b42326f301905e4f"
+"bytes": 153,
+"sha256": "adb787ccee50c264d7ce72b7f03aa32facbec84a82f0ace768727b6d6198e8c8"
 },
 {
 "path": "CONTENT_LICENSE.md",
-"bytes": 2332,
-"sha256": "4bcd5389782f60cd17bcff7e6d436c3128f2d7b8cc3a486b3e231c07635e3217"
+"bytes": 2338,
+"sha256": "0975b9821aed98e91f0f61356e8b951b80616807dd05b0803b7311fb5d0d2acd"
 },
 {
 "path": "CONTRIBUTING.md",
-"bytes": 1421,
-"sha256": "070794fe212165e254b5cf11038594fbf52dd32f18d5a1deae8005f0147d5c87"
+"bytes": 1424,
+"sha256": "7fb396257212d48ba6ac47d9869c56a06750be06547c4ba6a23dfb46753e2b61"
 },
 {
 "path": "data/datasets/daily-phrases.json",
@@ -40,17 +40,17 @@
 {
 "path": "data/README.md",
 "bytes": 222,
-"sha256": "a32630545e611836bf4036aec8d043318483cff7cc4f19d00d75788ace816608"
+"sha256": "7cbfd118121734e349c80e4c7e3ea26403bf48ea8688f3eb7f04c645543328e0"
 },
 {
 "path": "data/word-atlas.csv",
 "bytes": 5319425,
-"sha256": "2e4d4c72d3610b6c67567dba00cb312da42218a1404172660e2837a5027a7599"
+"sha256": "7c114c2ba92123bcb420ba391eaf553e5823d61c8806b6e79f4ce4b00752f983"
 },
 {
 "path": "data/word-atlas.json",
 "bytes": 8424281,
-"sha256": "cfcdba6e5cdb68bae1d11eca14a1277d3a84554b1848c37adbd0523711c85135"
+"sha256": "9ee976bcf943f47fe6aebc43601d2e133e1f2a1e5d3ba942f8c4ecc128fc7c54"
 },
 {
 "path": "docs/assets/atlas-desktop.jpg",
@@ -64,8 +64,8 @@
 },
 {
 "path": "docs/assets/banner.jpg",
-"bytes": 632057,
-"sha256": "213af1e756d0f562b146a99dc1cc1de1eb1494fee3111aa54bd464e4c6d49bcc"
+"bytes": 646203,
+"sha256": "4320f011157ed7cb1db4835ec9d8c8e1db56f587161b75fb96b6d4012200cd06"
 },
 {
 "path": "docs/assets/cover-v2.jpg",
@@ -125,27 +125,27 @@
 {
 "path": "docs/dataset.md",
 "bytes": 3879,
-"sha256": "c41e9dcb328143470efaae70de1e7c58dc730e25cc5b7fb483858c95458e0c6f"
+"sha256": "c8602fc2cc016ebeba1bb9319543598f9661ca5f3e443f64ed70cc8e2b244606"
 },
 {
 "path": "docs/deployment.md",
 "bytes": 687,
-"sha256": "f7bd39ddd68e4639219cfd40b4b83e1d28049101b52313bb6f280da955f09cfb"
+"sha256": "745983f212f25b0ed18c93851cbc6a54b3907401257401a1b5e9af3afe5dbc54"
 },
 {
 "path": "docs/learning-model.md",
 "bytes": 1330,
-"sha256": "4fb99e27f673d186a3fd575708997648c7aea68539728b10202379c23d58e32d"
+"sha256": "c5af1dc352c2a1ceb76c14f45a5da9207660a2fb1d7358cab05c2b2786cfed0b"
 },
 {
 "path": "docs/pipeline.md",
 "bytes": 1784,
-"sha256": "7b27d9b247a8a9bc34dd45f519f290babf2700e18320637bd7c6bc8d139d2dda"
+"sha256": "c795c30ae5716c84d843c28d758c51b48367096540a0f344403c7c556b8b75b7"
 },
 {
 "path": "index.html",
 "bytes": 1957,
-"sha256": "ed0d5d7e76a1f006e8d918bc8a27d6912176e5c10cd10f5c95002d93019fc096"
+"sha256": "0bc852bd20ea5aa31233ffb074d54e7737ab68ff2b730626bee15975d5ccffcb"
 },
 {
 "path": "LICENSE",
@@ -151560,7 +151560,7 @@
 {
 "path": "public/atlas/index.json",
 "bytes": 510437,
-"sha256": "aefe9f503cd0ad7fb5dfac468e37fe8cb820286bcc274c647393d16378fbee83"
+"sha256": "213c924e4b681b5cbbfe46753426495b3846895ee7c0d42b0252b9c7f2fbada7"
 },
 {
 "path": "public/atlas/thumb/a-m.webp",
@@ -188428,6 +188428,371 @@
 "sha256": "3946d75cf847034e7f270932091319b7430bd7241eeb4b5b1e6d5ea43e7dbae9"
 },
 {
+"path": "public/atlas/versions/2/entries/0.json",
+"bytes": 89349,
+"sha256": "9f8970b312ea6f0cb5121643a5e24d4d87705c3784927d3e137c2727ae43217b"
+},
+{
+"path": "public/atlas/versions/2/entries/1.json",
+"bytes": 88324,
+"sha256": "84c7ada45a1feb76137fb639ffd4bb7f43c7cb949a9574a9bcbe4c25b5b0f2c1"
+},
+{
+"path": "public/atlas/versions/2/entries/10.json",
+"bytes": 89886,
+"sha256": "8895ba4c13560c177500f55b64682d3b75646d6e8abf93c17052da867af2eaf0"
+},
+{
+"path": "public/atlas/versions/2/entries/11.json",
+"bytes": 90229,
+"sha256": "e16ea566488ffdfa4c16440c6061d0a2886a39b9aec551f99104c47b909ae082"
+},
+{
+"path": "public/atlas/versions/2/entries/12.json",
+"bytes": 90015,
+"sha256": "8ee5442e757949bd9fcf675f0ac4da1dc9e89483ec2b7be3600775784c19f1d6"
+},
+{
+"path": "public/atlas/versions/2/entries/13.json",
+"bytes": 90160,
+"sha256": "084cc7b492e74bce0c90fa3ccfa11d415d70e7a8fe507118b941a371fece9000"
+},
+{
+"path": "public/atlas/versions/2/entries/14.json",
+"bytes": 91387,
+"sha256": "4888ed31f00408c449e4937b18c0f02fb42c2673d87458f79d837d234d8a82bb"
+},
+{
+"path": "public/atlas/versions/2/entries/15.json",
+"bytes": 91366,
+"sha256": "22b4c9a312c790761d31ab13ca53c5fd9e5095669345f682f7c360e5cd1ed5cb"
+},
+{
+"path": "public/atlas/versions/2/entries/16.json",
+"bytes": 90248,
+"sha256": "d8fc41b619c08dabce21213d3db864ac568336344cc373255f9aee49a8b2f405"
+},
+{
+"path": "public/atlas/versions/2/entries/17.json",
+"bytes": 90821,
+"sha256": "1cd0b2e22595df161be5cb617ebda8f911a88c72572f343e163e9152c436502f"
+},
+{
+"path": "public/atlas/versions/2/entries/18.json",
+"bytes": 92825,
+"sha256": "49e6d7b3dbb147e301040cdd58dce18f44acfed3a451bd6770c2c23f5981ea23"
+},
+{
+"path": "public/atlas/versions/2/entries/19.json",
+"bytes": 92720,
+"sha256": "c57eb87e3ed9b90b8410d239b20ffedb152c506788c2eac331ed908076951d1f"
+},
+{
+"path": "public/atlas/versions/2/entries/2.json",
+"bytes": 89824,
+"sha256": "6bcfdf7030500abe73e15ebcad650212e0b650166d58cadec967e2b04c8c9997"
+},
+{
+"path": "public/atlas/versions/2/entries/20.json",
+"bytes": 93288,
+"sha256": "2fb776e21f5bcd3f9dfd393cba20303953638c60615833b2131b7bd52de04843"
+},
+{
+"path": "public/atlas/versions/2/entries/21.json",
+"bytes": 93622,
+"sha256": "25f839c01ff2b280352131a21ee946a3292ec282daa6a4d01b1302291445d9bb"
+},
+{
+"path": "public/atlas/versions/2/entries/22.json",
+"bytes": 91725,
+"sha256": "91b538becf8df3f1ee2d59372eb3f82cc229809efb3177ccf0283f11bd929eeb"
+},
+{
+"path": "public/atlas/versions/2/entries/23.json",
+"bytes": 94545,
+"sha256": "53ea0442e48078d0591669753e22bfca97ae761957448795b7d0892ce59610f4"
+},
+{
+"path": "public/atlas/versions/2/entries/24.json",
+"bytes": 93079,
+"sha256": "3f251b19ee3485753ded05f1433e7353803e655cff182fa4b1052b437adb0cb3"
+},
+{
+"path": "public/atlas/versions/2/entries/25.json",
+"bytes": 92877,
+"sha256": "c9e334d47858ea8e2b94c76ade65a23a4653ce1672f404b9cb626b4277dc5e6b"
+},
+{
+"path": "public/atlas/versions/2/entries/26.json",
+"bytes": 93901,
+"sha256": "5e27265dc253245546e6d41f83517452f9cc5c4954eae8da05a790adba590673"
+},
+{
+"path": "public/atlas/versions/2/entries/27.json",
+"bytes": 92906,
+"sha256": "9569b7241907932ba84a684c2af64fbbcd3c47f95449ee518e33a12e4938cab6"
+},
+{
+"path": "public/atlas/versions/2/entries/28.json",
+"bytes": 92832,
+"sha256": "19455e25b363cef438bcca8fa8350fa105ba8ae5619edf833434a54187acb549"
+},
+{
+"path": "public/atlas/versions/2/entries/29.json",
+"bytes": 92440,
+"sha256": "2100d1c6be4edac94add2ac6ba4c9b996ebfa36862c81723e820f31fa37bec6e"
+},
+{
+"path": "public/atlas/versions/2/entries/3.json",
+"bytes": 89550,
+"sha256": "a74a6f2e50ebe185b6f2084a29a6b5af11e4384ebb4ba2abd7a2075261c422f2"
+},
+{
+"path": "public/atlas/versions/2/entries/30.json",
+"bytes": 93449,
+"sha256": "8603c82be6203b74099b35363bb5ac47635d2438410709d40e93af47d74f2a12"
+},
+{
+"path": "public/atlas/versions/2/entries/31.json",
+"bytes": 92500,
+"sha256": "42da797f26da4a97f557be1a8ff216ba2613cb2f770e323c8c5d8139ca816999"
+},
+{
+"path": "public/atlas/versions/2/entries/32.json",
+"bytes": 93974,
+"sha256": "cc0c6485779957d56b926027a346f849ac872f79ec767098d80bc1a7e00b7b4d"
+},
+{
+"path": "public/atlas/versions/2/entries/33.json",
+"bytes": 95027,
+"sha256": "8d23a763705f3a4869d4e727c745cdee4ff198766cc6b4cfc899e3cb21622922"
+},
+{
+"path": "public/atlas/versions/2/entries/34.json",
+"bytes": 93158,
+"sha256": "d578610330191bb3c2970832afc4254a0217622d4ebd6bc24de9de5c32f2cb48"
+},
+{
+"path": "public/atlas/versions/2/entries/35.json",
+"bytes": 95645,
+"sha256": "a35e5891695321b61a97e5d17d551f8f45657f0781f744f3c29bccedf38ffc1e"
+},
+{
+"path": "public/atlas/versions/2/entries/36.json",
+"bytes": 95157,
+"sha256": "9b400e86479512288a93b2cc32d247047c44f866c130e661356f0b4f92578900"
+},
+{
+"path": "public/atlas/versions/2/entries/37.json",
+"bytes": 94658,
+"sha256": "e43dca2c17555a64b008fa8e7a111ae886f4f4d4f25adb13adcfcfc30b4dc37b"
+},
+{
+"path": "public/atlas/versions/2/entries/38.json",
+"bytes": 94009,
+"sha256": "85c327a69f320000ea91819894c2056a6d6d2acd6db9a9de8bb9e93881236a07"
+},
+{
+"path": "public/atlas/versions/2/entries/39.json",
+"bytes": 95842,
+"sha256": "8facc80d185a49de413a42b7fa830fe9353b893d1d10c2cbd1eeee320d21b8e4"
+},
+{
+"path": "public/atlas/versions/2/entries/4.json",
+"bytes": 90629,
+"sha256": "623540b980d49f16c9fbc3adfb444a0dceb36c9a5f756474b2b0856c762ef8cc"
+},
+{
+"path": "public/atlas/versions/2/entries/40.json",
+"bytes": 93376,
+"sha256": "505e373a3f31afa78e0807c7f5081ecf46bd13be12e2361d31f29279e22f80ed"
+},
+{
+"path": "public/atlas/versions/2/entries/41.json",
+"bytes": 95732,
+"sha256": "86b1f737657ec897ef97a73f7729e86aac0f46bfe3cf79775695bced46e3c35d"
+},
+{
+"path": "public/atlas/versions/2/entries/42.json",
+"bytes": 95626,
+"sha256": "3a6965a12d3e780906944809f4ec192d8e88ef11dcd54bdc4ed590ed1175cd64"
+},
+{
+"path": "public/atlas/versions/2/entries/43.json",
+"bytes": 95200,
+"sha256": "76897fee769cf315e210d80ab5dd8b365066b498cfc81e74418c19f8a89c33c2"
+},
+{
+"path": "public/atlas/versions/2/entries/44.json",
+"bytes": 94504,
+"sha256": "d461f053563ad375322e8caa1fcd7b2c5812ae90f7f43066765f0b458079d047"
+},
+{
+"path": "public/atlas/versions/2/entries/45.json",
+"bytes": 94520,
+"sha256": "4b1c12c4e6d39dafbeb867c57044acd22d8b72c44ab444741c318c03b63be184"
+},
+{
+"path": "public/atlas/versions/2/entries/46.json",
+"bytes": 92790,
+"sha256": "acc15352687e0ed2a46b27eaa8964ca37fcf6b31554c163c275ac0e5b2cad859"
+},
+{
+"path": "public/atlas/versions/2/entries/47.json",
+"bytes": 94527,
+"sha256": "c88a1241e15fc2a9b3e17d1b4c044ac10e66965e73f518e11c4297ddcaa4cc78"
+},
+{
+"path": "public/atlas/versions/2/entries/48.json",
+"bytes": 93624,
+"sha256": "d01b2940dc0c5193f4c4a4fa8981d798a6eb123782e93b98857c0cc6a49bdb1e"
+},
+{
+"path": "public/atlas/versions/2/entries/49.json",
+"bytes": 93598,
+"sha256": "6367ac38d89ff87870237821d04e9169a5e4aaae0e31c5a31a3f658e815e69b7"
+},
+{
+"path": "public/atlas/versions/2/entries/5.json",
+"bytes": 89135,
+"sha256": "4a00e355bfc3576f1c93565b0d9cee7c0be6247e2e9b221c72d421e38d8ab08c"
+},
+{
+"path": "public/atlas/versions/2/entries/50.json",
+"bytes": 94060,
+"sha256": "8f9d27b4492334ef4939eef46de21c6281326d348232c7c7dc2311b8c2583dbc"
+},
+{
+"path": "public/atlas/versions/2/entries/51.json",
+"bytes": 94554,
+"sha256": "6eb04c65ccb807ae84d7ecc253fb17bccbbf936e2762ec196a4705a349cd3018"
+},
+{
+"path": "public/atlas/versions/2/entries/52.json",
+"bytes": 93924,
+"sha256": "34ea911b16a284fee631c7cfd12a09b3b2785054ff8d402fbbadcd2489cfaadd"
+},
+{
+"path": "public/atlas/versions/2/entries/53.json",
+"bytes": 94588,
+"sha256": "72441cddaf06fb0eb99764f575653db8f0446fb85fa1c3f5df8961b52258147f"
+},
+{
+"path": "public/atlas/versions/2/entries/54.json",
+"bytes": 92804,
+"sha256": "3067e6adf5d6e55e7ee83917fba9e6f5fab52db3dde92f75f088f5b88c787028"
+},
+{
+"path": "public/atlas/versions/2/entries/55.json",
+"bytes": 94730,
+"sha256": "15d940c065d46d9eb48087864d0c344c762acf4d75d9b478267b877529c47b85"
+},
+{
+"path": "public/atlas/versions/2/entries/56.json",
+"bytes": 93929,
+"sha256": "b42c079770731bfb21aa2c17e60915cdc504b2e041987f036550a81fbf2c662b"
+},
+{
+"path": "public/atlas/versions/2/entries/57.json",
+"bytes": 93956,
+"sha256": "f77a953ad795bb42ef7aebbdffa4352c92b4147cab93bcdd23557b20b54372fa"
+},
+{
+"path": "public/atlas/versions/2/entries/58.json",
+"bytes": 93600,
+"sha256": "ad7b669295adc304e706098b7eb265c5b56598bd48b37e7a1cdf07527b166be7"
+},
+{
+"path": "public/atlas/versions/2/entries/59.json",
+"bytes": 93533,
+"sha256": "7d7c79caa4ab297a38e5d7c74a91801578d762c694ac83503d4927d22149da81"
+},
+{
+"path": "public/atlas/versions/2/entries/6.json",
+"bytes": 92084,
+"sha256": "d7bcef3d296161286465d24a1ac6d93ffd4154f7cb86511487564b0a722a0877"
+},
+{
+"path": "public/atlas/versions/2/entries/60.json",
+"bytes": 92548,
+"sha256": "6f20db1a466fede9942d98c0d7fc6ea3ed5bbd470bebc79446de6663b2ed34a6"
+},
+{
+"path": "public/atlas/versions/2/entries/61.json",
+"bytes": 93924,
+"sha256": "27cf81b4ca36e3d33ded627bfe14d66d600ad49d2d62d8841b9ed5c6bedf6cd3"
+},
+{
+"path": "public/atlas/versions/2/entries/62.json",
+"bytes": 92979,
+"sha256": "4cf3f4f2676095cf686bd502f4c35fad4b4e77d6c93dc3666b6ac7093ea88989"
+},
+{
+"path": "public/atlas/versions/2/entries/63.json",
+"bytes": 94920,
+"sha256": "71400237207f383d75831d78ce984a12bc465545ce345cf964efa11705e6d248"
+},
+{
+"path": "public/atlas/versions/2/entries/64.json",
+"bytes": 94154,
+"sha256": "f6df00ca99ac86684da4064ca0767c0bfb7b1afc16acbf7dca51ee1b10461d17"
+},
+{
+"path": "public/atlas/versions/2/entries/65.json",
+"bytes": 94704,
+"sha256": "1e8c9ea2e9bfe388e49c3eb1419f4ab38ae6913face3082f9d9a8c8a913f542d"
+},
+{
+"path": "public/atlas/versions/2/entries/66.json",
+"bytes": 94785,
+"sha256": "302e1b3f0cdd1d99d6662e1b133a506d53744796a9c723607d6aa189a303ff2d"
+},
+{
+"path": "public/atlas/versions/2/entries/67.json",
+"bytes": 93590,
+"sha256": "b218bfe5d3f38b6da18e6c8d9a229716117132177f2b16d339ab2d549912791e"
+},
+{
+"path": "public/atlas/versions/2/entries/68.json",
+"bytes": 93953,
+"sha256": "98796b20594e11368a2b454fe891791e11b455177655eb9f467b2d16de2fbf4e"
+},
+{
+"path": "public/atlas/versions/2/entries/69.json",
+"bytes": 93013,
+"sha256": "8943ac0a4638410095982ac2da90f609e1d53da5f7fd64d97c9ebabfb6be45a3"
+},
+{
+"path": "public/atlas/versions/2/entries/7.json",
+"bytes": 88959,
+"sha256": "511540003332102fe7cceb3338008e1f1d0109a546e4a5b8efef03a972cb80f2"
+},
+{
+"path": "public/atlas/versions/2/entries/70.json",
+"bytes": 89606,
+"sha256": "bcd8da5079245d3bc06402f083664e9c755ba030548ce39381ee481c31ffe3b7"
+},
+{
+"path": "public/atlas/versions/2/entries/71.json",
+"bytes": 90105,
+"sha256": "a6a5fb5319b0386e9107ca5f5dd3fadde062df317dc6199ff4d34f41405c844e"
+},
+{
+"path": "public/atlas/versions/2/entries/72.json",
+"bytes": 87133,
+"sha256": "ce83f9fcea8059e1721638221fb1b2d77b076f321d771303eb9df9bc1b9cbb5d"
+},
+{
+"path": "public/atlas/versions/2/entries/8.json",
+"bytes": 91334,
+"sha256": "faec70703fcdcd8dab71ecc0584a2f77401bdb34e4a43790139b5d45f0a95a09"
+},
+{
+"path": "public/atlas/versions/2/entries/9.json",
+"bytes": 92667,
+"sha256": "94c583db1d4040d91c4c59ab816b7320e459e2fb1d64219daaa1eec0021f047b"
+},
+{
 "path": "public/brand/data.webp",
 "bytes": 43812,
 "sha256": "831bf85d371acfc4ee643057b1b4559c20b73c22ec0a23871cd0fbb4f5a58165"
@@ -188459,8 +188824,8 @@
 },
 {
 "path": "public/brand/og-card.jpg",
-"bytes": 472765,
-"sha256": "12000bb8a51c61d1af164003d7b0bcbc9e262b1b7ac405125ab7636cfb4fca52"
+"bytes": 481535,
+"sha256": "c2b075deb964d1feab69d9da13798831563e7affe13d33077d7d47a99ab42c94"
 },
 {
 "path": "public/brand/og.webp",
@@ -188580,7 +188945,7 @@
 {
 "path": "public/manifest.webmanifest",
 "bytes": 359,
-"sha256": "c9902bd4d1fd8f678ce7f2caf013bf65a1fb9b40abefd19b08927bbe39777827"
+"sha256": "c925a29b33c2e25509fba16a3b84295ab0e049b7fb994cca97c49e41ea164869"
 },
 {
 "path": "public/sfx/amb-cafe.mp3",
@@ -188710,17 +189075,17 @@
 {
 "path": "README.en.md",
 "bytes": 6858,
-"sha256": "062610d883118d72b876a02675ca6c914488aa55fdd9afa08b9f696f57e22d2a"
+"sha256": "0c336ce9d65d3b363ee9fd5e41ce5c8952ce4b7a15a68bca2ae49e27918d8deb"
 },
 {
 "path": "README.md",
-"bytes": 9307,
-"sha256": "5eca033c273acd25258de874c3b76c3cf0640fc8ab0cfdcff2f1e3d0c9f267ff"
+"bytes": 9316,
+"sha256": "9f47ba5d2a1a49cce8d1ab5412f8b070dcd0045787e4dd21b1f646dbe655fe24"
 },
 {
 "path": "scripts/atlas/build_atlas.py",
 "bytes": 7736,
-"sha256": "130078a8df7aef10e3f1f6bd96c9748efad20c0c48cd839304a87434ddb89150"
+"sha256": "425c3c3eddfa29be3f4f4ec5753f46bacf88364d84e5fca63bbf467174858cfb"
 },
 {
 "path": "scripts/atlas/build_datasets.py",
@@ -188750,7 +189115,7 @@
 {
 "path": "scripts/atlas/gen_galaxy_audio.sh",
 "bytes": 2087,
-"sha256": "f541ef89adcfcb65844749b0fa3db91b89f5d8935c1e2fc3fd355749aadf21ae"
+"sha256": "c9707952e052768f9ad0bd9e387ad465c73e57335b8f04a6d533f4dc655a6840"
 },
 {
 "path": "scripts/atlas/gen_images.py",
@@ -188769,8 +189134,8 @@
 },
 {
 "path": "scripts/atlas/gen_text.py",
-"bytes": 5323,
-"sha256": "542fac73fe64c14bc5069331a574879aeb4804e83e6f4d9769491730ad334c04"
+"bytes": 5410,
+"sha256": "44e5d5286008f914ad1755c2f1f5a70cd12a237eaeaf28a8a1ef469ef9468f75"
 },
 {
 "path": "scripts/atlas/gen_word_audio.py",
@@ -188790,22 +189155,22 @@
 {
 "path": "scripts/record-demo.mjs",
 "bytes": 6050,
-"sha256": "c7cf68139f4df7c26dcb29935448b82f9e4a64e940fbdb38adf197960434dac9"
+"sha256": "ca8f8f891ca3072d5073570d25d284b77403087b27ba71304864af6f64a64969"
 },
 {
 "path": "scripts/render-cards.mjs",
-"bytes": 8213,
-"sha256": "fac3529c6f6926e08c016c031ced0944168a6d8ce4ccc6a7502ca8cc93acd788"
+"bytes": 8239,
+"sha256": "9afdb9d87fd4d53dcfdb77a26e7a0843b6f9789cfb2c0aa3976663748d83ec48"
 },
 {
 "path": "SECURITY.md",
-"bytes": 1284,
-"sha256": "ce724d1aeb6a960803bee821eeefa1c1d485c084f75a47e0d71746917d8e4254"
+"bytes": 1287,
+"sha256": "dcd31ffcc295786d4eb5ed33fb7ce3335564f6d413c3f01d87401f7e90965675"
 },
 {
 "path": "src/App.tsx",
 "bytes": 17205,
-"sha256": "126aaa78e9a89461b636e3feddd0f00946be1168c7de70eb50fd6f98d220c609"
+"sha256": "38241ec2e2c41ffe834d85933a0b8e48a626d37108f24f7194de54ea33b69d5b"
 },
 {
 "path": "src/atlas/context.tsx",
@@ -188815,7 +189180,7 @@
 {
 "path": "src/atlas/data.ts",
 "bytes": 7468,
-"sha256": "43d8152116d3490b701d0ec5ce38fb994285131ab6aaefa9ac8e15483e834761"
+"sha256": "35ade7ef515ceb4be477eb4e4739d15e448df8dbdd18290c10c3a99f5d411dac"
 },
 {
 "path": "src/atlas/datasets.ts",
@@ -188840,7 +189205,7 @@
 {
 "path": "src/galaxy/Galaxy.tsx",
 "bytes": 14451,
-"sha256": "c7e6efb3ac79d4fd285d0bfacc960f22953216b8340a9d6dfd2a8bbaac1bb820"
+"sha256": "7058cecacce50e19cdd40e3cc59d58890f8b5734c7e73a50533df00cc5fae603"
 },
 {
 "path": "src/galaxy/layout.ts",
@@ -188850,7 +189215,7 @@
 {
 "path": "src/galaxy/share.ts",
 "bytes": 2722,
-"sha256": "f9564334c65838efc1bc7708320149b575c2261a6914618f04ed73ba427f7c44"
+"sha256": "16a9f248d850b268e695560a9205c8e3a6f5626bf1a60cfd6a6bf7bda0823dda"
 },
 {
 "path": "src/lib/audio.ts",
@@ -188875,12 +189240,12 @@
 {
 "path": "src/lib/sound.ts",
 "bytes": 4629,
-"sha256": "f3a2d2dbb1670e0a1a3d969e36589f4e847b05b73a501b5536b796998008bd38"
+"sha256": "8b47965ce15e4fd9366eff6e63d07981883756df8c71598b834b40bc82e55324"
 },
 {
 "path": "src/lib/text.test.ts",
 "bytes": 1717,
-"sha256": "07a8c84afeccab8585d30e38dcb92c3ca69ae16dbae55b561de3ac217e7face7"
+"sha256": "4d894c4b765cd8f112039289c8e4c18986462342bd149836fc77436059d8b9ac"
 },
 {
 "path": "src/lib/text.ts",
@@ -188904,38 +189269,38 @@
 },
 {
 "path": "src/pages/About.tsx",
-"bytes": 4955,
-"sha256": "464e33a481c501251f5b79a8ccaf2d8c72cf84ed9602f3ed49e2aeedd10f1a50"
+"bytes": 4961,
+"sha256": "04778e6547de19b979e159b850795911739a8761735d00560eae8b0c9edbec1c"
 },
 {
 "path": "src/pages/Atlas.tsx",
 "bytes": 14861,
-"sha256": "c79b15c6298964c6f430c9b1090cecf2e6d388bc2043746d5e8ee6f9129d4d9a"
+"sha256": "16c44b1ec2f32bf998878b13ebc8778d643b5685c0466ccdc4e2c0bd640c5c15"
 },
 {
 "path": "src/pages/Learn.tsx",
 "bytes": 24189,
-"sha256": "91ddd36dcbacd538b932f6677a959354a0e262a025a16328f1ec4fb4271501bc"
+"sha256": "2bff8b47a58821d5e084634b78eb1ced9f8f5221ca8689d69e4f173ddc15b4fa"
 },
 {
 "path": "src/pages/Me.tsx",
-"bytes": 13387,
-"sha256": "3a198696e1280fee82207efce045a5b45caac40bb02b8b04ba7e1cfc12df02a7"
+"bytes": 13390,
+"sha256": "95391a1cb94680034d2978ec0a4c7f7f5b369d7905d98b7767205d80f0cafbb8"
 },
 {
 "path": "src/pages/Onboarding.tsx",
 "bytes": 2536,
-"sha256": "2e1602aa5a692654f6616271f9a8e53f75f6da458085435b0f96f297dfc8943d"
+"sha256": "a5f9260d65d661463e1788f4f5d74672c8ac7ed9f902e5710c054bcb7e9d8110"
 },
 {
 "path": "src/pages/Practice.tsx",
 "bytes": 14741,
-"sha256": "9a0501b168c9b5f59e46b9df5a6aef38caa411284e9a0b36eeb62375293573ab"
+"sha256": "7b88e3a5b2fe44fdd049417a73840a43982ec3bd44ae4e467ad7fee785ac484e"
 },
 {
 "path": "src/pages/Today.tsx",
 "bytes": 13962,
-"sha256": "4872a7b6881ea6c1f63e5203a8ccb1214d6f3f0210103e37c31a2def37d168e4"
+"sha256": "7649500b40eba5947a77aeafdbb147d80725f937d9ca810a8a442fec57e9b411"
 },
 {
 "path": "src/store/import-backup.test.ts",
@@ -188950,7 +189315,7 @@
 {
 "path": "src/store/session.test.ts",
 "bytes": 3944,
-"sha256": "bc5867e3855a29f7f2a67e6235c0eefa3414d0cb00731c08dfafac7a122d0046"
+"sha256": "8a7a4b41ec7b17e831c013ed348cdeb1e7707f06913ec5eadedb2f0b9ba1adcb"
 },
 {
 "path": "src/store/session.ts",
@@ -188965,7 +189330,7 @@
 {
 "path": "src/store/srs.ts",
 "bytes": 3265,
-"sha256": "75970a6227f9c613cca7c8bd0af2efccb12a9e1280ce5202402ae80d20f92919"
+"sha256": "5d6d1a7a43774e3cb1c8ba9b557a0d3c94403d412785b5e335ec7fd7857f47aa"
 },
 {
 "path": "src/store/store.test.ts",
@@ -188985,12 +189350,12 @@
 {
 "path": "src/ui/Ambience.tsx",
 "bytes": 3871,
-"sha256": "3c7a7fa4b08a1d8cd3d97b9d4d48730004e9fed8297f105681ec67fa7536ffae"
+"sha256": "bd6b7f5ba9050722ed7ed48c99b6a3089962d5d56c4ec02cc3c06bf4eceea8d6"
 },
 {
 "path": "src/ui/EntryView.tsx",
 "bytes": 8630,
-"sha256": "a179e8e250e236ae13c70a8657d9fe46159acb42046f65543bd1c967308e5565"
+"sha256": "4fda0300b2301cb8aafb6287557e354ac05472054171c3c2d98e0d8563a72e79"
 },
 {
 "path": "src/ui/Illustration.tsx",
@@ -189000,12 +189365,12 @@
 {
 "path": "src/ui/Logo.tsx",
 "bytes": 1028,
-"sha256": "eaca7314a7d25d5a39636038128e747dc1f8068a914f2a50af01b20f15008393"
+"sha256": "b3880971d40908067282b0d9fef67bcdb192fca73a1297198a6b0ff3fafdc187"
 },
 {
 "path": "src/ui/Palette.tsx",
 "bytes": 4154,
-"sha256": "447ffd0f3057b97d36bbb065fabc6a8d379bfa9a3f3903a9937722a1493c826c"
+"sha256": "72d74054e5150df80b13fe410aded3adc675a77c314a3494ad313d1f7569db89"
 },
 {
 "path": "src/ui/Ring.tsx",
@@ -189015,27 +189380,27 @@
 {
 "path": "src/ui/share.ts",
 "bytes": 4640,
-"sha256": "38bfdaf9d224a9e1d458e60c39b5b1bf128bf222ef7eeda04f26c5dbe7e3ad5d"
+"sha256": "50c75671fc81a1068bb2d91430c502a767b6bb63b3ff585a24c32d99e7006082"
 },
 {
 "path": "src/ui/shareSession.ts",
 "bytes": 3973,
-"sha256": "8aadff364ee6ae89e317ce5f77a49d70f9ec7dd70cfb03a65b57dec0cb96bfd5"
+"sha256": "72c2f8075b09136b139dddaf351c236ebf120d2bac836e8ed44f4af47a07812e"
 },
 {
 "path": "src/ui/Sheet.tsx",
 "bytes": 2197,
-"sha256": "2b6f748d07300324ec611abce8f1f832eb1a217e6adfea8933cdcee2f827f153"
+"sha256": "81acf3d77b57f131a2b9c7585c2bf481a16bf99ea2a01924b1f1dcff21b126fd"
 },
 {
 "path": "src/ui/Speak.tsx",
 "bytes": 1260,
-"sha256": "c64fe1f568f9f9145e0388f0edd92211126cbd5598287f6ec449a3e1093088a9"
+"sha256": "f3f93131385205b85c750945e0235a5b230c7bbc6882eb6c00c1638d9fe13394"
 },
 {
 "path": "src/ui/Splash.tsx",
 "bytes": 9536,
-"sha256": "fd516bb3505c3f7ee11b8d927f506af4ea4e135a51381f169ed055fa22c91941"
+"sha256": "95eeccac2f69a33e5de78b5e98bc5babf517ec2eddaf1ffc0ac905b06de53b27"
 },
 {
 "path": "src/ui/Toast.tsx",

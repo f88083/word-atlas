@@ -9,3 +9,5 @@ output/
 .DS_Store
 .playwright-cli/
 *.tsbuildinfo
+/graphify-out/
+/local-scripts/

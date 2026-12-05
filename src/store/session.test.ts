@@ -13,7 +13,7 @@ const w = (word: string, zh: string): WordRef => ({ id: `w${n}`, word, zh, ipa: 
 const atlasOf = (words: WordRef[]) => ({ words } as unknown as Atlas);
 
 test("never offers a distractor that shares any meaning with the answer", () => {
-  const spring = w("spring", "n. 春天；弹簧 | n. 泉水");
+  const spring = w("spring", "n. 春天；彈簧 | n. 泉水");
   const fountain = w("fountain", "n. 泉水"); // 泉水 is a *secondary* sense of spring
   const clean1 = w("summer", "n. 夏天");
   const clean2 = w("winter", "n. 冬天");
@@ -25,12 +25,12 @@ test("never offers a distractor that shares any meaning with the answer", () => 
 
 test("never offers two distractors that share a meaning", () => {
   const spring = w("spring", "n. 春天");
-  const car = w("car", "n. 小汽车；轿车");
-  const automobile = w("automobile", "n. 轿车"); // shares 轿车 with car, different full gloss
-  const book = w("book", "n. 书本");
+  const car = w("car", "n. 小汽車；轎車");
+  const automobile = w("automobile", "n. 轎車"); // shares 轎車 with car, different full gloss
+  const book = w("book", "n. 書本");
   const atlas = atlasOf([spring, car, automobile, book]);
   const options = distractors(atlas, spring, "meaning", 1);
-  assert.ok(!(options.includes(car.id) && options.includes(automobile.id)), "car and automobile share 轿车; only one may appear");
+  assert.ok(!(options.includes(car.id) && options.includes(automobile.id)), "car and automobile share 轎車; only one may appear");
 });
 
 function makeAtlas(words: WordRef[], version: number) {
