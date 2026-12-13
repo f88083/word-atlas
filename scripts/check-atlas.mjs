@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const pub = path.join(root, "public/atlas");
 const read = (file) => JSON.parse(fs.readFileSync(path.join(pub, file), "utf8"));
-const expectedIds = ["word-atlas-open", "toeic", "daily-phrases"];
+const expectedIds = ["word-atlas-open", "toeic", "daily-phrases", "english-in-context"];
 const { datasets } = read("catalog.json");
 const errors = [];
 const fail = (message) => {
@@ -17,7 +17,7 @@ const report = [];
 const mediaBits = { img: 1, thumb: 0, uk: 2, us: 4, ex: 8, ex2: 16 };
 
 if (JSON.stringify(datasets.map(({ id }) => id)) !== JSON.stringify(expectedIds))
-  fail("catalog must list IELTS, TOEIC and daily phrases once");
+  fail("catalog must list these datasets in order: " + expectedIds.join(", "));
 
 for (const { id, index: file } of datasets) {
   const legacy = id === expectedIds[0];
