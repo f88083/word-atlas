@@ -20,7 +20,7 @@ location ^~ /words/ {
 
 ## GitHub Pages
 
-倉庫帶有 `.github/workflows/pages.yml`。在倉庫 Settings → Pages 選擇 “GitHub Actions”，然後手動運行 “Deploy to GitHub Pages”。
+發布倉庫帶有 `.github/workflows/pages.yml`。在倉庫 Settings → Pages 選擇 “GitHub Actions”，推送至 `main` 分支時會自動建置及部署網站。需要重新部署時，也可手動運行工作流程。
 
 ## 體積
 
