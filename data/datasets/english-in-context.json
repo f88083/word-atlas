@@ -316,13 +316,17 @@
         {
           "en": "Because there's no such thing as monsters, honey,",
           "zh": "因為根本沒有怪物這回事，寶貝。"
+        },
+        {
+          "en": "There's no such thing as monsters, honey.",
+          "zh": "寶貝，世界上根本沒有怪物這回事。"
         }
       ],
       "col": [
         "There's no such thing as a free lunch.｜天下沒有白吃的午餐。"
       ],
       "tip": "as 後面可接單數名詞片語，如 a perfect schedule，也可接複數名詞，如 monsters。",
-      "note": "《夢魘絕鎮》FROM S01E01 · 00:11:24 · 字幕 121"
+      "note": "《夢魘絕鎮》FROM S01E01 · 00:11:24 · 字幕 121\n《夢魘絕鎮》FROM S01E02 · 00:00:37 · 字幕 15"
     },
     {
       "id": "from-s01e01-128",
@@ -343,13 +347,17 @@
         {
           "en": "Lauren rope you guys into another bake-off, or what?",
           "zh": "蘿倫又把你們拉去參加烘焙比賽了，還是怎樣？"
+        },
+        {
+          "en": "Let me guess, my dad try to rope you into a game of chess.",
+          "zh": "我猜猜，我爸想拉你陪他下一盤西洋棋，對吧？"
         }
       ],
       "col": [
         "rope someone into helping｜把某人拉來幫忙"
       ],
       "tip": "into 後接名詞或動名詞。語氣口語，常帶打趣或略有抱怨的意味。原句省略了問句開頭的 Did。",
-      "note": "《夢魘絕鎮》FROM S01E01 · 00:12:26 · 字幕 128"
+      "note": "《夢魘絕鎮》FROM S01E01 · 00:12:26 · 字幕 128\n《夢魘絕鎮》FROM S01E02 · 00:25:00 · 字幕 433–434"
     },
     {
       "id": "from-s01e01-162",
@@ -430,7 +438,7 @@
         "get knocked down by the wind｜被風吹倒"
       ],
       "tip": "get knocked down 是口語被動說法。must've gotten 表示對已發生的事做推測。",
-      "note": "《夢魘絕鎮》FROM S01E01 · 00:15:47 · 字幕 178"
+      "note": "《夢魘絕鎮》FROM S01E01 · 00:15:47 · 字幕 178\n《夢魘絕鎮》FROM S01E02 · 00:00:41 · 字幕 17"
     },
     {
       "id": "from-s01e01-179",
@@ -783,7 +791,7 @@
         "interrupt a meeting｜打斷會議"
       ],
       "tip": "Sorry to interrupt 是常見的禮貌插話用語。service 在此指追思儀式。",
-      "note": "《夢魘絕鎮》FROM S01E01 · 00:23:11 · 字幕 263"
+      "note": "《夢魘絕鎮》FROM S01E01 · 00:23:11 · 字幕 263\n《夢魘絕鎮》FROM S01E02 · 00:00:45 · 字幕 18"
     },
     {
       "id": "from-s01e01-265",
@@ -1185,13 +1193,17 @@
         {
           "en": "Can you stitch the kid up inside",
           "zh": "你能在裡面幫那孩子縫合傷口……"
+        },
+        {
+          "en": "Can you stitch the kid up inside the RV?",
+          "zh": "你能在露營車裡幫那孩子縫合傷口嗎？"
         }
       ],
       "col": [
         "get stitched up｜接受傷口縫合"
       ],
       "tip": "原文只摘到 inside。口語可以直接用人當受詞。",
-      "note": "《夢魘絕鎮》FROM S01E01 · 00:41:53 · 字幕 592"
+      "note": "《夢魘絕鎮》FROM S01E01 · 00:41:53 · 字幕 592\n《夢魘絕鎮》FROM S01E02 · 00:01:30 · 字幕 32"
     },
     {
       "id": "from-s01e01-603",
@@ -1266,13 +1278,2798 @@
         {
           "en": "You left the fucking spike strip down!",
           "zh": "你他媽的把釘帶留在地上沒收！"
+        },
+        {
+          "en": "I mean, if you didn't leave the fuckin' spike strip down--",
+          "zh": "我是說，要是你沒把那該死的阻車釘帶放著不收……"
         }
       ],
       "col": [
         "leave the seat down｜讓座圈保持放下"
       ],
       "tip": "left 是 leave 的過去式。原句的 fucking 用來加強責備語氣，屬粗話。",
-      "note": "《夢魘絕鎮》FROM S01E01 · 00:49:11 · 字幕 699"
+      "note": "《夢魘絕鎮》FROM S01E01 · 00:49:11 · 字幕 699\n《夢魘絕鎮》FROM S01E02 · 00:19:39 · 字幕 353"
+    },
+    {
+      "id": "from-s01e02-019",
+      "w": "point someone in the direction of",
+      "topic": "travel",
+      "senses": [
+        {
+          "pos": "句型",
+          "zh": "指引某人前往……",
+          "en": "to show someone which way to go to reach a place"
+        }
+      ],
+      "ex": [
+        {
+          "en": "Could you point me in the direction of the nearest ATM?",
+          "zh": "可以告訴我最近的提款機往哪走嗎？"
+        },
+        {
+          "en": "I was wondering if you could point me in the direction of the highway.",
+          "zh": "請問往公路要怎麼走？"
+        }
+      ],
+      "col": [
+        "point someone toward the exit｜指引某人往出口走"
+      ],
+      "tip": "問路時用 Could you point me ...?，也可用於請人指點該找哪個人或資源。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:00:45 · 字幕 18–19"
+    },
+    {
+      "id": "from-s01e02-020",
+      "w": "right up that hill",
+      "topic": "travel",
+      "senses": [
+        {
+          "pos": "方向用語",
+          "zh": "就沿著那個坡往上",
+          "en": "straight up the slope in question"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The campsite is right up that hill.",
+          "zh": "營地就在那個坡上頭。"
+        },
+        {
+          "en": "Yeah, you just keep on following the road right up that hill, right where you were going and you'll see.",
+          "zh": "對，你就照原本的方向，沿著這條路一直往坡上走，就會看到了。"
+        }
+      ],
+      "col": [
+        "right down the street｜就在這條街前面"
+      ],
+      "tip": "right 在此強調路線直接，沒有向右轉的意思。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:00:50 · 字幕 20–21"
+    },
+    {
+      "id": "from-s01e02-020-2",
+      "w": "keep on following the road",
+      "topic": "travel",
+      "senses": [
+        {
+          "pos": "指路用語",
+          "zh": "繼續沿著這條路走",
+          "en": "to continue along the course of a road"
+        }
+      ],
+      "ex": [
+        {
+          "en": "Keep on following the road until you reach a bridge.",
+          "zh": "繼續順著路走，直到看到一座橋。"
+        },
+        {
+          "en": "Yeah, you just keep on following the road right up that hill, right where you were going and you'll see.",
+          "zh": "對，你就照原本的方向，沿著這條路一直往坡上走，就會看到了。"
+        }
+      ],
+      "col": [
+        "follow the road around the bend｜沿著路轉過彎"
+      ],
+      "tip": "keep on 後接動名詞。follow the road 包含順著路的彎度走。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:00:50 · 字幕 20–21"
+    },
+    {
+      "id": "from-s01e02-028",
+      "w": "make a mess",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "弄得一團糟",
+          "en": "to leave something dirty, untidy or badly disorganized"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The kids made a mess in the kitchen.",
+          "zh": "孩子們把廚房弄得一團亂。"
+        },
+        {
+          "en": "Look at the mess he made.",
+          "zh": "看看他把這裡弄成什麼樣子了。"
+        }
+      ],
+      "col": [
+        "make a mess of things｜把事情搞砸"
+      ],
+      "tip": "the mess he made 是省略關係代名詞的說法，可指現場的亂象或造成的麻煩。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:01:20 · 字幕 28"
+    },
+    {
+      "id": "from-s01e02-032",
+      "w": "RV",
+      "topic": "travel",
+      "senses": [
+        {
+          "pos": "n.",
+          "zh": "露營車",
+          "en": "a recreational vehicle equipped for living in while traveling"
+        }
+      ],
+      "ex": [
+        {
+          "en": "We rented an RV for a week.",
+          "zh": "我們租了一週的露營車。"
+        },
+        {
+          "en": "Can you stitch the kid up inside the RV?",
+          "zh": "你能在露營車裡幫那孩子縫合傷口嗎？"
+        }
+      ],
+      "col": [
+        "an RV park｜露營車營地"
+      ],
+      "tip": "recreational vehicle 的縮寫，逐字母念，前面用 an。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:01:30 · 字幕 32"
+    },
+    {
+      "id": "from-s01e02-050",
+      "w": "keep the airway open",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "維持呼吸道暢通",
+          "en": "to ensure that air can pass through the breathing passages"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The instructor explained what it means to keep the airway open.",
+          "zh": "講師解釋了什麼叫做維持呼吸道暢通。"
+        },
+        {
+          "en": "Keep the airway open like that.",
+          "zh": "像這樣維持呼吸道暢通。"
+        }
+      ],
+      "col": [
+        "a blocked airway｜阻塞的呼吸道"
+      ],
+      "tip": "keep 加受詞再接形容詞 open，表示使某物保持某種狀態。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:04:50 · 字幕 50"
+    },
+    {
+      "id": "from-s01e02-160",
+      "w": "have a seizure",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "出現癲癇樣發作",
+          "en": "to experience a sudden episode of abnormal electrical activity in the brain"
+        }
+      ],
+      "ex": [
+        {
+          "en": "She asked whether he had ever had a seizure.",
+          "zh": "她問他過去有沒有發作過。"
+        },
+        {
+          "en": "Has he had seizures like this before?",
+          "zh": "他以前也有這樣發作過嗎？"
+        }
+      ],
+      "col": [
+        "a seizure lasting a minute｜持續一分鐘的發作"
+      ],
+      "tip": "Has he had ...? 中第一個 has 是助動詞，had 是 have 的過去分詞。seizure 指一次發作。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:09:33 · 字幕 160"
+    },
+    {
+      "id": "from-s01e02-164",
+      "w": "a number of things",
+      "topic": "reason",
+      "senses": [
+        {
+          "pos": "phr.",
+          "zh": "好幾件事；多種可能",
+          "en": "several things or possibilities"
+        }
+      ],
+      "ex": [
+        {
+          "en": "A flashing light could mean a number of things.",
+          "zh": "燈號閃爍可能代表好幾種狀況。"
+        },
+        {
+          "en": "It could mean a number of things, trauma from the accident, but right now, we need to focus on getting this out of his leg so...",
+          "zh": "可能有好幾種原因，像是車禍造成的創傷。不過眼前得先把這東西從他腿裡取出來，所以……"
+        }
+      ],
+      "col": [
+        "a number of reasons｜好幾個原因"
+      ],
+      "tip": "a number of 後接複數名詞，和表示總數的 the number of 不同。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:09:43 · 字幕 164–166"
+    },
+    {
+      "id": "from-s01e02-165",
+      "w": "trauma from an accident",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "事故造成的創傷",
+          "en": "physical or psychological harm caused by an accident"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The report described the trauma from the accident.",
+          "zh": "報告描述了事故造成的創傷。"
+        },
+        {
+          "en": "It could mean a number of things, trauma from the accident, but right now, we need to focus on getting this out of his leg so...",
+          "zh": "可能有好幾種原因，像是車禍造成的創傷。不過眼前得先把這東西從他腿裡取出來，所以……"
+        }
+      ],
+      "col": [
+        "physical trauma｜身體創傷"
+      ],
+      "tip": "trauma 也能指心理創傷，這段對話是在討論車禍後的身體狀況。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:09:43 · 字幕 164–166"
+    },
+    {
+      "id": "from-s01e02-166",
+      "w": "get something out of something",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "句型",
+          "zh": "把某物從……裡取出來",
+          "en": "to remove something from inside something else"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I finally got the splinter out of my finger.",
+          "zh": "我終於把手指裡的木刺弄出來了。"
+        },
+        {
+          "en": "It could mean a number of things, trauma from the accident, but right now, we need to focus on getting this out of his leg so...",
+          "zh": "可能有好幾種原因，像是車禍造成的創傷。不過眼前得先把這東西從他腿裡取出來，所以……"
+        }
+      ],
+      "col": [
+        "get a stain out of a shirt｜去掉襯衫上的汙漬"
+      ],
+      "tip": "物件放在 get 和 out 之間，of 後面交代原來的位置。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:09:43 · 字幕 164–166"
+    },
+    {
+      "id": "from-s01e02-171",
+      "w": "give someone a little poke",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "口語",
+          "zh": "輕輕戳某人一下；輕扎一下",
+          "en": "to give someone a quick gentle jab"
+        }
+      ],
+      "ex": [
+        {
+          "en": "My brother gave me a little poke in the ribs.",
+          "zh": "我弟輕輕戳了我肋骨一下。"
+        },
+        {
+          "en": "Okay, sweets, we're just gonna give you a little poke, okay?",
+          "zh": "好，小甜心，我們只要給你輕輕扎一下，好嗎？"
+        }
+      ],
+      "col": [
+        "a poke in the arm｜在手臂上戳一下"
+      ],
+      "tip": "little 在劇中有安撫的作用，讓扎針聽起來沒那麼可怕。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:09:59 · 字幕 171"
+    },
+    {
+      "id": "from-s01e02-173",
+      "w": "sedative",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "n.",
+          "zh": "鎮靜劑",
+          "en": "a substance that makes someone calmer or sleepier"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The form asked whether I had taken a sedative.",
+          "zh": "表格上問我是否服用過鎮靜劑。"
+        },
+        {
+          "en": "It's a sedative, just to help keep him calm.",
+          "zh": "這是鎮靜劑，只是要幫他保持冷靜。"
+        }
+      ],
+      "col": [
+        "a mild sedative｜溫和的鎮靜劑"
+      ],
+      "tip": "作名詞時可說 a sedative，也可作形容詞，如 a sedative effect。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:10:03 · 字幕 173"
+    },
+    {
+      "id": "from-s01e02-190",
+      "w": "do someone any good",
+      "topic": "reason",
+      "senses": [
+        {
+          "pos": "慣用語",
+          "zh": "對某人有什麼幫助",
+          "en": "to benefit someone in any way"
+        }
+      ],
+      "ex": [
+        {
+          "en": "Will another reminder do us any good?",
+          "zh": "再提醒一次對我們會有幫助嗎？"
+        },
+        {
+          "en": "It's not like it's gonna do him any good here.",
+          "zh": "這東西在這裡又幫不了他什麼忙。"
+        }
+      ],
+      "col": [
+        "do no good｜沒有用"
+      ],
+      "tip": "any 常見於疑問或否定句。肯定句可說 A walk will do you good.",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:10:46 · 字幕 190"
+    },
+    {
+      "id": "from-s01e02-190-2",
+      "w": "It's not like ...",
+      "topic": "reason",
+      "senses": [
+        {
+          "pos": "口語句型",
+          "zh": "又不是說……",
+          "en": "used to dismiss an assumption or downplay a concern"
+        }
+      ],
+      "ex": [
+        {
+          "en": "It's not like we have to decide today.",
+          "zh": "我們又不是非得今天決定。"
+        },
+        {
+          "en": "It's not like it's gonna do him any good here.",
+          "zh": "這東西在這裡又幫不了他什麼忙。"
+        }
+      ],
+      "col": [
+        "It's not like I knew.｜我又不是早就知道。"
+      ],
+      "tip": "後接完整子句，常用來反駁對方暗示的前提。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:10:46 · 字幕 190"
+    },
+    {
+      "id": "from-s01e02-216",
+      "w": "take precautions",
+      "topic": "reason",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "採取預防措施",
+          "en": "to act in advance to reduce a risk"
+        }
+      ],
+      "ex": [
+        {
+          "en": "We took precautions against theft before the trip.",
+          "zh": "出發前我們做了防盜準備。"
+        },
+        {
+          "en": "I know none of this makes sense yet, but these are precautions we have to take.",
+          "zh": "我知道這一切目前還說不通，但這些是我們必須採取的預防措施。"
+        }
+      ],
+      "col": [
+        "take extra precautions｜採取額外防範措施"
+      ],
+      "tip": "英文慣用 take 搭配 precautions，against 後接想防範的風險。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:11:59 · 字幕 215–216"
+    },
+    {
+      "id": "from-s01e02-236",
+      "w": "look the other way",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "慣用語",
+          "zh": "睜一隻眼閉一隻眼",
+          "en": "to deliberately ignore something wrong"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The referee looked the other way when they broke the rules.",
+          "zh": "他們犯規時，裁判裝作沒看見。"
+        },
+        {
+          "en": "But-but Donna, she-- she looks the other way sometimes, and we all get a little wiggle room on one or two things.",
+          "zh": "可是 Donna 有時會睜一隻眼閉一隻眼，我們在一兩件事上都可以有一點彈性。"
+        }
+      ],
+      "col": [
+        "choose to look the other way｜選擇視而不見"
+      ],
+      "tip": "在違規情境中，這個說法暗示明知有問題卻不干預。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:13:15 · 字幕 235–237"
+    },
+    {
+      "id": "from-s01e02-237",
+      "w": "wiggle room",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "n.",
+          "zh": "可通融或調整的空間",
+          "en": "freedom to make small changes or exceptions"
+        }
+      ],
+      "ex": [
+        {
+          "en": "Is there any wiggle room on the price?",
+          "zh": "價格還有商量的空間嗎？"
+        },
+        {
+          "en": "But-but Donna, she-- she looks the other way sometimes, and we all get a little wiggle room on one or two things.",
+          "zh": "可是 Donna 有時會睜一隻眼閉一隻眼，我們在一兩件事上都可以有一點彈性。"
+        }
+      ],
+      "col": [
+        "get a little wiggle room on a deadline｜期限上獲得一點彈性"
+      ],
+      "tip": "不可數。on 後可指出有彈性的項目，例如價格、規則或期限。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:13:15 · 字幕 235–237"
+    },
+    {
+      "id": "from-s01e02-249",
+      "w": "Shoo!",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "感嘆詞",
+          "zh": "去去去；快走開！",
+          "en": "a sound used to send someone or an animal away"
+        }
+      ],
+      "ex": [
+        {
+          "en": "Shoo! Get off the kitchen counter!",
+          "zh": "去去去！快從廚房檯面上下來！"
+        },
+        {
+          "en": "Now, take your peaches and shoo.",
+          "zh": "好了，拿著你的桃子走開。"
+        }
+      ],
+      "col": [
+        "shoo a fly away｜把蒼蠅趕走"
+      ],
+      "tip": "對人說可能是打趣，也可能顯得不客氣，取決於語氣。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:14:00 · 字幕 249"
+    },
+    {
+      "id": "from-s01e02-252",
+      "w": "harmless",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "adj.",
+          "zh": "無害的；不會傷人的",
+          "en": "unlikely to cause injury or damage"
+        }
+      ],
+      "ex": [
+        {
+          "en": "That spider looks scary, but it's harmless.",
+          "zh": "那隻蜘蛛看起來很可怕，但牠無害。"
+        },
+        {
+          "en": "He's creepy, but he's harmless.",
+          "zh": "他讓人有點毛骨悚然，不過不會傷人。"
+        }
+      ],
+      "col": [
+        "a harmless joke｜無傷大雅的玩笑"
+      ],
+      "tip": "字尾 -less 表示缺少某物。harmless 也能形容人的行為沒有惡意。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:14:10 · 字幕 252"
+    },
+    {
+      "id": "from-s01e02-256",
+      "w": "a fancy way of saying ...",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "句型",
+          "zh": "把……講得比較花俏的說法",
+          "en": "an elaborate way to express a simple idea"
+        }
+      ],
+      "ex": [
+        {
+          "en": "Pre-owned is a fancy way of saying used.",
+          "zh": "「前人擁有過的」只是「二手的」比較花俏的講法。"
+        },
+        {
+          "en": "It's just a fancy way of saying I'm here to keep you company.",
+          "zh": "就是一種比較花俏的說法，意思是我來陪你。"
+        }
+      ],
+      "col": [
+        "a polite way of saying no｜委婉拒絕的說法"
+      ],
+      "tip": "of 後用 saying，可帶一點調侃意味，把複雜的用詞講白。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:14:20 · 字幕 256"
+    },
+    {
+      "id": "from-s01e02-256-2",
+      "w": "keep someone company",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "陪伴某人",
+          "en": "to spend time with someone so they are not alone"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I'll keep you company while you wait.",
+          "zh": "你等的時候我陪你。"
+        },
+        {
+          "en": "It's just a fancy way of saying I'm here to keep you company.",
+          "zh": "就是一種比較花俏的說法，意思是我來陪你。"
+        }
+      ],
+      "col": [
+        "keep each other company｜彼此作伴"
+      ],
+      "tip": "人放在 keep 和 company 之間，company 在此指陪伴。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:14:20 · 字幕 256"
+    },
+    {
+      "id": "from-s01e02-258",
+      "w": "freak out",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "嚇壞；慌了手腳",
+          "en": "to suddenly become very frightened or upset"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I freaked out when my wallet went missing.",
+          "zh": "皮夾不見時我整個慌了。"
+        },
+        {
+          "en": "Sometimes people freak out a bit the first night.",
+          "zh": "有些人第一晚會有點慌。"
+        }
+      ],
+      "col": [
+        "freak someone out｜把某人嚇壞"
+      ],
+      "tip": "口語。人自己慌了用 freak out，某件事嚇到我可說 It freaked me out.",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:14:27 · 字幕 258"
+    },
+    {
+      "id": "from-s01e02-277",
+      "w": "I wasn't being funny.",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "口語",
+          "zh": "我剛才是認真的。",
+          "en": "used to say that a remark was meant seriously"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I wasn't being funny. I really do need a ladder.",
+          "zh": "我沒在開玩笑。我真的需要梯子。"
+        },
+        {
+          "en": "I wasn't being funny.",
+          "zh": "我不是在開玩笑。"
+        }
+      ],
+      "col": [
+        "try to be funny｜想逗人笑"
+      ],
+      "tip": "being funny 描述當下刻意逗趣的行為，這句用來澄清說話的用意。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:15:39 · 字幕 277"
+    },
+    {
+      "id": "from-s01e02-283",
+      "w": "get in someone's head",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "慣用語",
+          "zh": "擾亂某人的心思",
+          "en": "to affect someone's thoughts and make them doubt themselves"
+        }
+      ],
+      "ex": [
+        {
+          "en": "Don't let one bad review get in your head.",
+          "zh": "別讓一則負評亂了你的心。"
+        },
+        {
+          "en": "They whisper, try to get in your head.",
+          "zh": "它們會低聲說話，試著擾亂你的思緒。"
+        }
+      ],
+      "col": [
+        "get inside an opponent's head｜擾亂對手的心理"
+      ],
+      "tip": "常用於競爭或心理施壓的情境，head 前要用所有格。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:15:56 · 字幕 283"
+    },
+    {
+      "id": "from-s01e02-289",
+      "w": "look out",
+      "topic": "travel",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "往外看；往遠處看",
+          "en": "to direct your gaze outward"
+        }
+      ],
+      "ex": [
+        {
+          "en": "We looked out across the valley.",
+          "zh": "我們向外眺望整座山谷。"
+        },
+        {
+          "en": "Just look out.",
+          "zh": "往外看就好。"
+        }
+      ],
+      "col": [
+        "look out over the harbor｜眺望港口"
+      ],
+      "tip": "上一句要對方別往下看，因此這裡是叫人向外望。單獨急喊 Look out! 常指「小心！」。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:16:11 · 字幕 289"
+    },
+    {
+      "id": "from-s01e02-307",
+      "w": "wait it out",
+      "topic": "reason",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "耐心等到事情過去",
+          "en": "to wait until a difficult situation ends"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The rain was heavy, so we waited it out in a café.",
+          "zh": "雨很大，我們就在咖啡店等雨停。"
+        },
+        {
+          "en": "Hey, we just have to wait it out, okay?",
+          "zh": "嘿，我們只要撐到事情過去，好嗎？"
+        }
+      ],
+      "col": [
+        "wait out the storm｜等暴風雨過去"
+      ],
+      "tip": "代名詞 it 要放在 wait 和 out 之間。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:17:31 · 字幕 307"
+    },
+    {
+      "id": "from-s01e02-318",
+      "w": "rattle someone",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "v.",
+          "zh": "使某人慌亂、動搖",
+          "en": "to make someone nervous or less confident"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The sudden question rattled me.",
+          "zh": "這個突如其來的問題讓我慌了手腳。"
+        },
+        {
+          "en": "Try to rattle you. Get in your head. Make you do something stupid.",
+          "zh": "試著讓你心慌，擾亂你的思緒，讓你做傻事。"
+        }
+      ],
+      "col": [
+        "get rattled｜感到慌亂"
+      ],
+      "tip": "rattle 也指發出喀啦聲。以人作受詞時常形容擾亂情緒。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:17:58 · 字幕 318–320"
+    },
+    {
+      "id": "from-s01e02-334",
+      "w": "be scared out of one's mind",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "慣用語",
+          "zh": "嚇得魂飛魄散",
+          "en": "to be extremely frightened"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I was scared out of my mind on that ride.",
+          "zh": "坐那個遊樂設施時我嚇得魂飛魄散。"
+        },
+        {
+          "en": "They must be scared out of their minds!",
+          "zh": "他們一定嚇得魂飛魄散了！"
+        }
+      ],
+      "col": [
+        "be scared to death｜嚇得要命"
+      ],
+      "tip": "所有格和主詞呼應。複數主詞常說 scared out of their minds。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:18:50 · 字幕 334"
+    },
+    {
+      "id": "from-s01e02-336",
+      "w": "fucked-up",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "adj.",
+          "zh": "糟透的；很不對勁的",
+          "en": "seriously wrong or deeply messed up"
+        }
+      ],
+      "ex": [
+        {
+          "en": "That's a fucked-up thing to say to a friend.",
+          "zh": "對朋友講那種話也太混帳了。"
+        },
+        {
+          "en": "Yeah. It's a fucked-up way.",
+          "zh": "對，這辦法真他媽糟。"
+        }
+      ],
+      "col": [
+        "a messed-up situation｜很糟的局面"
+      ],
+      "tip": "粗俗、語氣強烈。放在名詞前常加連字號，正式場合可改用 deeply troubling。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:18:55 · 字幕 336"
+    },
+    {
+      "id": "from-s01e02-339",
+      "w": "make up a room",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "整理好房間供人入住",
+          "en": "to prepare a room for someone to stay in"
+        }
+      ],
+      "ex": [
+        {
+          "en": "We made up the guest room for my aunt.",
+          "zh": "我們整理好客房給阿姨住。"
+        },
+        {
+          "en": "There's a room made up for you on the third floor.",
+          "zh": "三樓有一間替你們準備好的房間。"
+        }
+      ],
+      "col": [
+        "have a room made up｜請人把房間整理好"
+      ],
+      "tip": "a room made up for you 中的 made up 修飾 room，表示已替你備好。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:19:02 · 字幕 339"
+    },
+    {
+      "id": "from-s01e02-340",
+      "w": "call it a night",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "慣用語",
+          "zh": "今晚就到這裡；收工休息",
+          "en": "to end an evening's activity and go home or to bed"
+        }
+      ],
+      "ex": [
+        {
+          "en": "It's getting late. Let's call it a night.",
+          "zh": "時間不早了，我們今晚就到這吧。"
+        },
+        {
+          "en": "Just let the guys know when you're ready to call it a night.",
+          "zh": "你們準備休息時，只要告訴那些人就好。"
+        }
+      ],
+      "col": [
+        "be ready to call it a night｜準備結束今晚的活動"
+      ],
+      "tip": "常用於聚會或工作告一段落。白天可說 call it a day。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:19:04 · 字幕 340"
+    },
+    {
+      "id": "from-s01e02-343",
+      "w": "carry someone in",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "把某人抱進來或抬進來",
+          "en": "to bring someone inside by lifting and supporting them"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The child fell asleep, so I carried her in.",
+          "zh": "孩子睡著了，我就把她抱進屋裡。"
+        },
+        {
+          "en": "Uh, the man we helped carry in, is he...",
+          "zh": "呃，我們幫忙抬進來的那個人，他……"
+        }
+      ],
+      "col": [
+        "help carry someone in｜幫忙把某人抬進來"
+      ],
+      "tip": "原句 the man we helped carry in 省略了關係代名詞，the man 是 carry 的受詞。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:19:11 · 字幕 343"
+    },
+    {
+      "id": "from-s01e02-344",
+      "w": "be out",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "口語",
+          "zh": "失去意識；沉睡中",
+          "en": "to be asleep or unconscious"
+        }
+      ],
+      "ex": [
+        {
+          "en": "He was still out when I left the recovery room.",
+          "zh": "我離開恢復室時他還沒醒。"
+        },
+        {
+          "en": "Ah, yeah, no, that guy, uh, yeah, he's still out.",
+          "zh": "啊，對，那個人啊，他還沒醒。"
+        }
+      ],
+      "col": [
+        "be out cold｜完全失去意識或睡得很沉"
+      ],
+      "tip": "依前後文指人還沒醒。be out 也可指人不在家，不能一律譯成昏迷。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:19:14 · 字幕 344"
+    },
+    {
+      "id": "from-s01e02-345",
+      "w": "be on drugs",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "口語",
+          "zh": "正在用藥；受毒品影響",
+          "en": "to be taking medication or using recreational drugs"
+        }
+      ],
+      "ex": [
+        {
+          "en": "They asked what drugs I was on at the time.",
+          "zh": "他們問我當時在服用哪些藥物。"
+        },
+        {
+          "en": "I mean, I don't know what kind of drugs that guy was on, but he's gonna have a hell of a time when he wakes up.",
+          "zh": "我是說，我不知道那傢伙用了什麼藥，但他醒來時一定會很難熬。"
+        }
+      ],
+      "col": [
+        "be on medication｜正在服藥"
+      ],
+      "tip": "what drugs ... on 可問藥物種類。直接說某人 is on drugs 常暗指吸毒，語氣可能帶指控。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:19:17 · 字幕 345–346"
+    },
+    {
+      "id": "from-s01e02-346",
+      "w": "have a hell of a time",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "慣用語",
+          "zh": "吃足苦頭；過得很難熬",
+          "en": "to have a very difficult experience"
+        }
+      ],
+      "ex": [
+        {
+          "en": "We had a hell of a time finding a parking space.",
+          "zh": "我們費了好大一番功夫才找到車位。"
+        },
+        {
+          "en": "I mean, I don't know what kind of drugs that guy was on, but he's gonna have a hell of a time when he wakes up.",
+          "zh": "我是說，我不知道那傢伙用了什麼藥，但他醒來時一定會很難熬。"
+        }
+      ],
+      "col": [
+        "have a hell of a time doing something｜做某事吃盡苦頭"
+      ],
+      "tip": "非正式，hell 帶粗俗色彩。也可能表示玩得非常盡興，須看語境。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:19:17 · 字幕 345–346"
+    },
+    {
+      "id": "from-s01e02-353",
+      "w": "spike strip",
+      "topic": "travel",
+      "senses": [
+        {
+          "pos": "n.",
+          "zh": "阻車釘帶",
+          "en": "a strip of spikes used to puncture vehicle tires"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The news footage showed a spike strip across the road.",
+          "zh": "新聞畫面裡有一條橫跨路面的阻車釘帶。"
+        },
+        {
+          "en": "I mean, if you didn't leave the fuckin' spike strip down--",
+          "zh": "我是說，要是你沒把那該死的阻車釘帶放著不收……"
+        }
+      ],
+      "col": [
+        "a tire spike strip｜刺破輪胎用的釘帶"
+      ],
+      "tip": "spike 是尖釘，strip 指細長的一條。原句的 fuckin' 是粗俗的加強語氣。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:19:39 · 字幕 353"
+    },
+    {
+      "id": "from-s01e02-362",
+      "w": "could use a little something",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "口語",
+          "zh": "現在正需要來點什麼",
+          "en": "would appreciate a small amount of something"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I could use a little something to eat.",
+          "zh": "我現在真想吃點東西。"
+        },
+        {
+          "en": "Just in case you could use a little something to take the edge off.",
+          "zh": "想說你也許需要喝點什麼，放鬆一下。"
+        }
+      ],
+      "col": [
+        "could use a little help｜正需要一點幫忙"
+      ],
+      "tip": "could use 常委婉表示當下的需要，未必指使用某件物品。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:20:01 · 字幕 361–362"
+    },
+    {
+      "id": "from-s01e02-362-2",
+      "w": "take the edge off",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "慣用語",
+          "zh": "緩和強烈的不適或情緒",
+          "en": "to make an unpleasant feeling less intense"
+        }
+      ],
+      "ex": [
+        {
+          "en": "A short walk took the edge off my anxiety.",
+          "zh": "散步一下讓我的焦慮緩和了些。"
+        },
+        {
+          "en": "Just in case you could use a little something to take the edge off.",
+          "zh": "想說你也許需要喝點什麼，放鬆一下。"
+        }
+      ],
+      "col": [
+        "take the edge off the hunger｜稍微止餓"
+      ],
+      "tip": "edge 比喻感受最強烈的部分，通常只緩解一部分。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:20:01 · 字幕 361–362"
+    },
+    {
+      "id": "from-s01e02-363",
+      "w": "a kind gesture",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "一番好意；貼心的舉動",
+          "en": "an action that shows kindness"
+        }
+      ],
+      "ex": [
+        {
+          "en": "Saving me a seat was a kind gesture.",
+          "zh": "幫我留座位真貼心。"
+        },
+        {
+          "en": "It's a kind gesture.",
+          "zh": "這是一番好意。"
+        }
+      ],
+      "col": [
+        "as a gesture of goodwill｜作為善意的表示"
+      ],
+      "tip": "gesture 在此指表達心意的行動，也可指手勢。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:20:05 · 字幕 363"
+    },
+    {
+      "id": "from-s01e02-389",
+      "w": "a clean pull",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "一次乾淨俐落的拉動",
+          "en": "a smooth, decisive pulling motion"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The drawer came free with one clean pull.",
+          "zh": "俐落一拉，抽屜就鬆開了。"
+        },
+        {
+          "en": "Okay. We're gonna do a nice clean pull.",
+          "zh": "好，我們要一次俐落地把它拔出來。"
+        }
+      ],
+      "col": [
+        "one clean pull｜俐落地一拉"
+      ],
+      "tip": "clean 形容動作俐落順暢。原句 nice clean pull 的 nice 也在加強語氣。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:21:45 · 字幕 389"
+    },
+    {
+      "id": "from-s01e02-392",
+      "w": "as still as possible",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "句型",
+          "zh": "盡可能保持不動",
+          "en": "with as little movement as possible"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I stayed as still as possible for the photo.",
+          "zh": "拍照時我盡量保持不動。"
+        },
+        {
+          "en": "So we need him as still as possible.",
+          "zh": "所以我們要讓他盡可能保持不動。"
+        }
+      ],
+      "col": [
+        "remain perfectly still｜保持一動也不動"
+      ],
+      "tip": "still 在此是形容詞。as 加形容詞再接 as possible，表示盡量做到某種程度。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:21:52 · 字幕 392"
+    },
+    {
+      "id": "from-s01e02-393",
+      "w": "hold on to something",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "抓住某物不放",
+          "en": "to keep a firm grip on something"
+        }
+      ],
+      "ex": [
+        {
+          "en": "She held on to the railing as the bus turned.",
+          "zh": "公車轉彎時，她緊抓著扶手。"
+        },
+        {
+          "en": "Boyd, hold on to his legs, and you can hold his neck area. Okay?",
+          "zh": "Boyd，抓住他的腿。你可以扶住他的脖子，好嗎？"
+        }
+      ],
+      "col": [
+        "hold on to someone's hand｜抓緊某人的手"
+      ],
+      "tip": "on to 後面是抓住的對象，也常拼成 onto。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:21:55 · 字幕 393–394"
+    },
+    {
+      "id": "from-s01e02-405",
+      "w": "hold someone still",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "句型",
+          "zh": "扶住或固定住某人，使其不動",
+          "en": "to keep someone from moving by holding them"
+        }
+      ],
+      "ex": [
+        {
+          "en": "She held the puppy still for a photo.",
+          "zh": "她抱穩小狗，好讓人拍照。"
+        },
+        {
+          "en": "Okay. Good. Hold him still!",
+          "zh": "好，把他固定住別動！"
+        }
+      ],
+      "col": [
+        "hold the camera still｜拿穩相機"
+      ],
+      "tip": "hold still 是自己別動；hold someone still 則是讓別人保持不動。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:22:19 · 字幕 405"
+    },
+    {
+      "id": "from-s01e02-415",
+      "w": "patch someone up",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "替某人包紮、處理傷口",
+          "en": "to treat someone's injuries, often quickly"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The nurse patched me up after the fall.",
+          "zh": "我摔倒後，護理師幫我處理了傷口。"
+        },
+        {
+          "en": "We're gonna patch you up, okay?",
+          "zh": "我們要幫你處理傷口，好嗎？"
+        }
+      ],
+      "col": [
+        "get patched up｜讓人處理傷口"
+      ],
+      "tip": "口語泛指處理傷勢，不一定涉及縫合。stitch someone up 則明確指縫傷口。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:22:39 · 字幕 415"
+    },
+    {
+      "id": "from-s01e02-432",
+      "w": "stop by",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "順道去；短暫拜訪",
+          "en": "to visit a place briefly"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I'll stop by the bakery on my way home.",
+          "zh": "我回家路上會順道去麵包店。"
+        },
+        {
+          "en": "So I, uh, stopped by the clinic the other day.",
+          "zh": "所以我前幾天順道去了診所。"
+        }
+      ],
+      "col": [
+        "stop by for coffee｜順道來喝杯咖啡"
+      ],
+      "tip": "地點可以直接接在 by 後面，像 stop by the clinic。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:24:58 · 字幕 432"
+    },
+    {
+      "id": "from-s01e02-455",
+      "w": "hang on by a thread",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "慣用語",
+          "zh": "勉強撐住；岌岌可危",
+          "en": "to be barely managing to continue"
+        }
+      ],
+      "ex": [
+        {
+          "en": "After three sleepless nights, I was hanging on by a thread.",
+          "zh": "連續三晚沒睡，我已經快撐不住了。"
+        },
+        {
+          "en": "I-- After what happened to Lauren and Megan, I feel like I'm hanging on by a thread here.",
+          "zh": "自從 Lauren 和 Megan 的事發生後，我覺得自己快撐不下去了。"
+        }
+      ],
+      "col": [
+        "a relationship hanging by a thread｜岌岌可危的關係"
+      ],
+      "tip": "比喻只靠一根線維繫。人作主詞時可形容情緒快要崩潰。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:26:03 · 字幕 453–455"
+    },
+    {
+      "id": "from-s01e02-483",
+      "w": "lie awake",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "躺著睡不著",
+          "en": "to be awake while lying in bed"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I've lain awake for hours thinking about the interview.",
+          "zh": "我躺了好幾個小時睡不著，一直想著面試的事。"
+        },
+        {
+          "en": "You don't know how many nights I've laid awake wishing that were true.",
+          "zh": "你不知道我有多少個晚上躺著睡不著，多希望那是真的。"
+        }
+      ],
+      "col": [
+        "lie awake at night｜夜裡躺著無法入眠"
+      ],
+      "tip": "表示躺的變化為 lie、lay、lain。原字幕保留 I've laid awake，標準完成式為 I've lain awake。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:27:52 · 字幕 482–483"
+    },
+    {
+      "id": "from-s01e02-484",
+      "w": "drive down a road",
+      "topic": "travel",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "沿著一條路開車",
+          "en": "to travel along a road by car"
+        }
+      ],
+      "ex": [
+        {
+          "en": "We drove down a narrow road lined with trees.",
+          "zh": "我們沿著兩旁都是樹的窄路開車。"
+        },
+        {
+          "en": "How many times did you drive down that road today?",
+          "zh": "你今天開車走過那條路幾次了？"
+        }
+      ],
+      "col": [
+        "drive down the coast｜沿海岸開車"
+      ],
+      "tip": "down 在道路語境可單指沿著某條路，不一定是下坡或往南。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:27:58 · 字幕 484"
+    },
+    {
+      "id": "from-s01e02-486",
+      "w": "end up being ...",
+      "topic": "reason",
+      "senses": [
+        {
+          "pos": "句型",
+          "zh": "結果竟是……；最後成了……",
+          "en": "to turn out to be something in the end"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The shortcut ended up being the longest route.",
+          "zh": "那條捷徑結果竟是最遠的路。"
+        },
+        {
+          "en": "How many hours did you spend in the car, going in a straight line that somehow ended up being a circle?",
+          "zh": "你在車上坐了幾個鐘頭，明明走的是直線，最後卻莫名其妙繞了一圈？"
+        }
+      ],
+      "col": [
+        "end up being a mistake｜結果成了錯誤"
+      ],
+      "tip": "end up 後面接動名詞。being 後可接名詞或形容詞，常暗示出乎意料。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:28:01 · 字幕 485–486"
+    },
+    {
+      "id": "from-s01e02-494",
+      "w": "a real character",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "口語",
+          "zh": "很有個性、令人印象深刻的人",
+          "en": "a person with a distinctive or amusing personality"
+        }
+      ],
+      "ex": [
+        {
+          "en": "My grandpa was a real character who wore a tie to the beach.",
+          "zh": "我爺爺很有個性，連去海邊都打領帶。"
+        },
+        {
+          "en": "My sister, she was a real character.",
+          "zh": "我那個姊妹啊，真是個有意思的人。"
+        }
+      ],
+      "col": [
+        "quite a character｜很有意思的人"
+      ],
+      "tip": "character 在這裡指有鮮明個性的人，語氣常帶笑意或感情。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:28:26 · 字幕 494"
+    },
+    {
+      "id": "from-s01e02-495",
+      "w": "not to be trifled with",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "慣用語",
+          "zh": "不好惹；不可輕視",
+          "en": "too formidable to be treated casually or disrespectfully"
+        }
+      ],
+      "ex": [
+        {
+          "en": "Our new captain is not to be trifled with.",
+          "zh": "我們的新隊長可不好惹。"
+        },
+        {
+          "en": "Not a woman to be trifled with, I'll tell you that.",
+          "zh": "我跟你說，她可不是好惹的女人。"
+        }
+      ],
+      "col": [
+        "a force not to be trifled with｜不可小覷的力量"
+      ],
+      "tip": "trifle with 有輕慢、隨便對待的意思，常用被動形式警告別人。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:28:30 · 字幕 495"
+    },
+    {
+      "id": "from-s01e02-496",
+      "w": "kick the teeth off a bear",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "誇飾",
+          "zh": "連熊的牙都敢踢掉",
+          "en": "a colorful exaggeration describing a fearless fighter"
+        }
+      ],
+      "ex": [
+        {
+          "en": "She talks as if she could kick the teeth off a bear.",
+          "zh": "她說起話來好像連熊的牙都能踢掉。"
+        },
+        {
+          "en": "She'd kick the teeth off a bear if it looked at her sideways.",
+          "zh": "就算是熊，只要敢斜眼看她，她也會把牠的牙踢掉。"
+        }
+      ],
+      "col": [
+        "as fierce as a bear｜像熊一樣兇猛"
+      ],
+      "tip": "這是角色在此處的誇張形容，別當成固定成語。一般描述打掉牙齒可說 knock someone's teeth out。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:28:34 · 字幕 496–497"
+    },
+    {
+      "id": "from-s01e02-497",
+      "w": "look at someone sideways",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "慣用語",
+          "zh": "斜眼看人；看人的眼神不對勁",
+          "en": "to give someone a suspicious or disapproving look"
+        }
+      ],
+      "ex": [
+        {
+          "en": "He looked at me sideways when I asked for a third slice.",
+          "zh": "我開口要第三片時，他斜眼看了我一下。"
+        },
+        {
+          "en": "She'd kick the teeth off a bear if it looked at her sideways.",
+          "zh": "就算是熊，只要敢斜眼看她，她也會把牠的牙踢掉。"
+        }
+      ],
+      "col": [
+        "give someone a sideways look｜斜睨某人"
+      ],
+      "tip": "也可能只是側眼一看，這裡誇張地說只要對方眼神不對就會惹怒她。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:28:34 · 字幕 496–497"
+    },
+    {
+      "id": "from-s01e02-507",
+      "w": "spoil",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "v.",
+          "zh": "食物腐壞、變質",
+          "en": "to become unfit to eat"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The milk spoiled during the power outage.",
+          "zh": "停電期間牛奶壞掉了。"
+        },
+        {
+          "en": "But my sister didn't want the deer to spoil.",
+          "zh": "可是她不想讓鹿肉壞掉。"
+        }
+      ],
+      "col": [
+        "let food spoil｜讓食物壞掉"
+      ],
+      "tip": "原句 deer 依狩獵情境指獵到的鹿，擔心的是鹿肉腐壞。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:29:09 · 字幕 507"
+    },
+    {
+      "id": "from-s01e02-508",
+      "w": "run out of something",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "用完；耗盡",
+          "en": "to have none of something left"
+        }
+      ],
+      "ex": [
+        {
+          "en": "We ran out of coffee this morning.",
+          "zh": "我們今天早上把咖啡喝完了。"
+        },
+        {
+          "en": "Plus, we'd run outta beer.",
+          "zh": "再說，我們啤酒喝光了。"
+        }
+      ],
+      "col": [
+        "run out of time｜時間用完"
+      ],
+      "tip": "outta 是 out of 的口語連音寫法。we'd run out 在此是 we had run out。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:29:12 · 字幕 508"
+    },
+    {
+      "id": "from-s01e02-511",
+      "w": "drive right by",
+      "topic": "travel",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "直接開車經過，沒停下來",
+          "en": "to pass in a vehicle without stopping"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The bus drove right by my stop.",
+          "zh": "公車直接開過我那一站，沒停下來。"
+        },
+        {
+          "en": "Saw some folks in the road, drove right by.",
+          "zh": "看到路上有人，也沒停，直接開過去了。"
+        }
+      ],
+      "col": [
+        "drive right past someone｜開車直接經過某人身旁"
+      ],
+      "tip": "right 加強直接經過的語氣，by 後面可以省略已知的地點。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:29:21 · 字幕 511"
+    },
+    {
+      "id": "from-s01e02-515",
+      "w": "run someone over",
+      "topic": "travel",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "開車撞倒或輾過某人",
+          "en": "to hit someone with a vehicle and drive over them"
+        }
+      ],
+      "ex": [
+        {
+          "en": "A cyclist nearly got run over at the intersection.",
+          "zh": "一名騎士在路口差點被車輾過。"
+        },
+        {
+          "en": "I thought my sister was gonna run the son of a bitch over.",
+          "zh": "我以為我姊妹要直接開車輾過那混蛋。"
+        }
+      ],
+      "col": [
+        "get run over by a car｜被車輾過"
+      ],
+      "tip": "代名詞須放中間，如 run him over。原句受詞是一個粗俗的罵人用語。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:29:34 · 字幕 515"
+    },
+    {
+      "id": "from-s01e02-515-2",
+      "w": "son of a bitch",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "n.",
+          "zh": "混蛋；王八蛋",
+          "en": "an offensive term for a person one dislikes"
+        }
+      ],
+      "ex": [
+        {
+          "en": "He called the driver a son of a bitch.",
+          "zh": "他罵那名駕駛是個混蛋。"
+        },
+        {
+          "en": "I thought my sister was gonna run the son of a bitch over.",
+          "zh": "我以為我姊妹要直接開車輾過那混蛋。"
+        }
+      ],
+      "col": [
+        "that son of a bitch｜那個混蛋"
+      ],
+      "tip": "強烈冒犯性的粗話。聽懂即可，在一般社交或正式場合應避免。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:29:34 · 字幕 515"
+    },
+    {
+      "id": "from-s01e02-521",
+      "w": "so still",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "phr.",
+          "zh": "靜得一動也不動",
+          "en": "completely motionless"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The fox stood so still that I almost missed it.",
+          "zh": "狐狸站得一動也不動，我差點沒看見牠。"
+        },
+        {
+          "en": "So still.",
+          "zh": "一動也不動。"
+        }
+      ],
+      "col": [
+        "lie completely still｜一動也不動地躺著"
+      ],
+      "tip": "still 在此表示靜止，so 加強程度。原句省略了主詞和動詞。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:30:00 · 字幕 521"
+    },
+    {
+      "id": "from-s01e02-522",
+      "w": "rip something off",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "用力撕下、扯掉",
+          "en": "to tear something away with force"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I ripped the old label off the box.",
+          "zh": "我把箱子上的舊標籤撕了下來。"
+        },
+        {
+          "en": "And then it ripped her face off, right in front of me, ripped it clean off.",
+          "zh": "然後它把她的臉皮撕下來，就在我眼前，整張撕掉了。"
+        }
+      ],
+      "col": [
+        "rip the lid off｜用力扯掉蓋子"
+      ],
+      "tip": "off 表示脫離原來的位置。這裡指實際扯下某物，和 rip someone off 指敲竹槓不同。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:30:04 · 字幕 522–523"
+    },
+    {
+      "id": "from-s01e02-523",
+      "w": "rip something clean off",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "句型",
+          "zh": "把某物整個扯掉",
+          "en": "to tear something off completely"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The wind ripped the sign clean off the wall.",
+          "zh": "風把招牌整個從牆上扯了下來。"
+        },
+        {
+          "en": "And then it ripped her face off, right in front of me, ripped it clean off.",
+          "zh": "然後它把她的臉皮撕下來，就在我眼前，整張撕掉了。"
+        }
+      ],
+      "col": [
+        "snap clean off｜整個斷掉"
+      ],
+      "tip": "clean 在 off 前作副詞，強調徹底分離，與乾淨無關。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:30:04 · 字幕 522–523"
+    },
+    {
+      "id": "from-s01e02-524",
+      "w": "skin an animal",
+      "topic": "culture",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "剝去動物的皮",
+          "en": "to remove the skin from an animal"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The documentary showed how hunters skinned a deer.",
+          "zh": "紀錄片呈現獵人如何剝鹿皮。"
+        },
+        {
+          "en": "Started skinning her with its hands in the street, just like we used to skin those deer.",
+          "zh": "它開始在街上徒手剝她的皮，就像以前我們剝鹿皮一樣。"
+        }
+      ],
+      "col": [
+        "skin a deer｜剝鹿皮"
+      ],
+      "tip": "skin 在此作動詞，過去式 skinned，現在分詞 skinning。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:30:10 · 字幕 524–525"
+    },
+    {
+      "id": "from-s01e02-529",
+      "w": "That's when ...",
+      "topic": "reason",
+      "senses": [
+        {
+          "pos": "句型",
+          "zh": "就是在那時……",
+          "en": "used to identify the moment something happened"
+        }
+      ],
+      "ex": [
+        {
+          "en": "That's when I realized I had the wrong key.",
+          "zh": "我就是在那時才發現拿錯鑰匙。"
+        },
+        {
+          "en": "And then I saw another one coming toward the car, and that's when I ran.",
+          "zh": "接著我看到另一個朝車子走過來，我就在那時逃跑了。"
+        }
+      ],
+      "col": [
+        "That's when it hit me.｜我那時才恍然大悟。"
+      ],
+      "tip": "承接前面描述的情境，再帶出發生轉折的時間點。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:30:25 · 字幕 528–529"
+    },
+    {
+      "id": "from-s01e02-534",
+      "w": "crawl into something",
+      "topic": "travel",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "爬進某處",
+          "en": "to move into a space on hands and knees or close to the ground"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The kitten crawled into a cardboard box.",
+          "zh": "小貓爬進了一個紙箱。"
+        },
+        {
+          "en": "I crawled into them and hid.",
+          "zh": "我爬進灌木叢裡躲了起來。"
+        }
+      ],
+      "col": [
+        "crawl into the bushes｜爬進灌木叢"
+      ],
+      "tip": "into 強調從外面進入裡面。原句 them 指前面提到的灌木叢。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:30:42 · 字幕 534"
+    },
+    {
+      "id": "from-s01e02-537",
+      "w": "make it through",
+      "topic": "reason",
+      "senses": [
+        {
+          "pos": "慣用語",
+          "zh": "撐過去；熬過",
+          "en": "to survive or manage to get through a difficult period"
+        }
+      ],
+      "ex": [
+        {
+          "en": "We made it through the first winter without a heater.",
+          "zh": "沒有暖氣，我們還是熬過了第一個冬天。"
+        },
+        {
+          "en": "They'd crawl into the bushes or find a place to hide and pray that they made it through till morning.",
+          "zh": "他們會爬進灌木叢，或找地方藏起來，祈禱自己能撐到天亮。"
+        }
+      ],
+      "col": [
+        "make it through the night｜撐過這一晚"
+      ],
+      "tip": "through 後可直接接一段時間，till morning 則指出要撐到天亮。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:30:50 · 字幕 536–537"
+    },
+    {
+      "id": "from-s01e02-538",
+      "w": "crouch",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "v.",
+          "zh": "蹲低身子；蹲伏",
+          "en": "to bend your knees and lower your body close to the ground"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I crouched behind the sofa to surprise my niece.",
+          "zh": "我蹲在沙發後面，想給姪女一個驚喜。"
+        },
+        {
+          "en": "So, there I was, crouching in those bushes, and when the blood stopped pounding in my head, I realized I could still hear my sister screaming.",
+          "zh": "我就那樣蹲在灌木叢裡。等腦袋裡那股怦怦直跳的感覺停了，我才發現還聽得到我姊妹的尖叫聲。"
+        }
+      ],
+      "col": [
+        "crouch down｜蹲下身"
+      ],
+      "tip": "crouch 常讓人想到為了躲藏、靠近或準備動作而壓低身體。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:30:58 · 字幕 538–540"
+    },
+    {
+      "id": "from-s01e02-539",
+      "w": "blood pounding in one's head",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "描述",
+          "zh": "感覺頭裡的血管怦怦直跳",
+          "en": "a strong pulsing sensation in the head"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I could feel the blood pounding in my head after the sprint.",
+          "zh": "短跑後，我感覺頭裡的血管怦怦直跳。"
+        },
+        {
+          "en": "So, there I was, crouching in those bushes, and when the blood stopped pounding in my head, I realized I could still hear my sister screaming.",
+          "zh": "我就那樣蹲在灌木叢裡。等腦袋裡那股怦怦直跳的感覺停了，我才發現還聽得到我姊妹的尖叫聲。"
+        }
+      ],
+      "col": [
+        "feel one's heart pounding｜感到心臟怦怦跳"
+      ],
+      "tip": "pound 描寫沉重有力的搏動。原句 stopped pounding 表示那股搏動感平息了。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:30:58 · 字幕 538–540"
+    },
+    {
+      "id": "from-s01e02-554",
+      "w": "saline",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "n.",
+          "zh": "生理食鹽水",
+          "en": "a solution of salt in water used in medical settings"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The label on the bottle said sterile saline.",
+          "zh": "瓶身標籤寫著無菌生理食鹽水。"
+        },
+        {
+          "en": "Saline - helps clean the wounds.",
+          "zh": "生理食鹽水，可以清潔傷口。"
+        }
+      ],
+      "col": [
+        "saline solution｜生理食鹽水"
+      ],
+      "tip": "saline 可單獨當不可數名詞，也可作形容詞修飾 solution。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:32:08 · 字幕 554"
+    },
+    {
+      "id": "from-s01e02-554-2",
+      "w": "clean a wound",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "清潔傷口",
+          "en": "to remove dirt or other material from a wound"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The nurse explained how she had cleaned the wound.",
+          "zh": "護理師解釋了她剛才是怎麼清潔傷口的。"
+        },
+        {
+          "en": "Saline - helps clean the wounds.",
+          "zh": "生理食鹽水，可以清潔傷口。"
+        }
+      ],
+      "col": [
+        "a deep wound｜很深的傷口"
+      ],
+      "tip": "clean 是動詞，wound 在這裡是傷口，和 wind 的過去式拼法相同、讀音不同。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:32:08 · 字幕 554"
+    },
+    {
+      "id": "from-s01e02-557",
+      "w": "not much in the way of ...",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "慣用語",
+          "zh": "在……方面沒什麼；缺少……",
+          "en": "very little of a particular kind of thing"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The cabin doesn't have much in the way of furniture.",
+          "zh": "這棟小木屋沒什麼家具。"
+        },
+        {
+          "en": "Well, we don't exactly have much in the way of supplies around here.",
+          "zh": "嗯，這裡可以說沒有多少醫療物資。"
+        }
+      ],
+      "col": [
+        "little in the way of evidence｜幾乎沒有證據"
+      ],
+      "tip": "in the way of 在此引出資源或事物的類別，和 get in the way of「妨礙」不同。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:32:14 · 字幕 556–557"
+    },
+    {
+      "id": "from-s01e02-558",
+      "w": "strip something off something",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "句型",
+          "zh": "把某物從另一物上拆下或剝掉",
+          "en": "to remove a part or layer from something"
+        }
+      ],
+      "ex": [
+        {
+          "en": "We stripped the old paint off the door.",
+          "zh": "我們把門上的舊漆刮掉了。"
+        },
+        {
+          "en": "Couple machines we stripped off an ambulance a few years back, but for the most part we just improvise where we can.",
+          "zh": "有幾台機器是幾年前從救護車上拆下來的，但大部分時候，我們能變通就變通。"
+        }
+      ],
+      "col": [
+        "strip parts off a car｜從車上拆下零件"
+      ],
+      "tip": "原句 machines 是被拆下的設備，off an ambulance 說明來源。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:32:17 · 字幕 558–559"
+    },
+    {
+      "id": "from-s01e02-559",
+      "w": "for the most part",
+      "topic": "reason",
+      "senses": [
+        {
+          "pos": "慣用語",
+          "zh": "大致上；多半",
+          "en": "in most cases or to a large extent"
+        }
+      ],
+      "ex": [
+        {
+          "en": "For the most part, the trip went smoothly.",
+          "zh": "這趟旅行大致上很順利。"
+        },
+        {
+          "en": "Couple machines we stripped off an ambulance a few years back, but for the most part we just improvise where we can.",
+          "zh": "有幾台機器是幾年前從救護車上拆下來的，但大部分時候，我們能變通就變通。"
+        }
+      ],
+      "col": [
+        "quiet for the most part｜大致上很安靜"
+      ],
+      "tip": "用來概括整體情況，同時保留少數例外的可能。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:32:17 · 字幕 558–559"
+    },
+    {
+      "id": "from-s01e02-559-2",
+      "w": "improvise",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "v.",
+          "zh": "因地制宜；臨時想辦法",
+          "en": "to manage by using whatever is available"
+        }
+      ],
+      "ex": [
+        {
+          "en": "We had no vase, so we improvised with a jar.",
+          "zh": "我們沒有花瓶，就臨時拿罐子來代替。"
+        },
+        {
+          "en": "Couple machines we stripped off an ambulance a few years back, but for the most part we just improvise where we can.",
+          "zh": "有幾台機器是幾年前從救護車上拆下來的，但大部分時候，我們能變通就變通。"
+        }
+      ],
+      "col": [
+        "improvise where possible｜能變通的地方就變通"
+      ],
+      "tip": "這裡指物資不足時就地想辦法，音樂情境中也可指即興演奏。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:32:17 · 字幕 558–559"
+    },
+    {
+      "id": "from-s01e02-562",
+      "w": "residency",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "n.",
+          "zh": "住院醫師訓練",
+          "en": "a period of supervised medical training after medical school"
+        }
+      ],
+      "ex": [
+        {
+          "en": "She completed her residency in pediatrics last year.",
+          "zh": "她去年完成了小兒科住院醫師訓練。"
+        },
+        {
+          "en": "Wasn't exactly the residency I had in mind.",
+          "zh": "這和我心中所想的住院醫師訓練可不太一樣。"
+        }
+      ],
+      "col": [
+        "a residency program｜住院醫師訓練計畫"
+      ],
+      "tip": "醫療語境中指醫師的臨床訓練，其他場合也可指居留身分。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:32:27 · 字幕 562"
+    },
+    {
+      "id": "from-s01e02-562-2",
+      "w": "have something in mind",
+      "topic": "reason",
+      "senses": [
+        {
+          "pos": "慣用語",
+          "zh": "心裡想著；原本設想",
+          "en": "to have a particular idea or plan in one's thoughts"
+        }
+      ],
+      "ex": [
+        {
+          "en": "What did you have in mind for dinner?",
+          "zh": "你晚餐原本想吃什麼？"
+        },
+        {
+          "en": "Wasn't exactly the residency I had in mind.",
+          "zh": "這和我心中所想的住院醫師訓練可不太一樣。"
+        }
+      ],
+      "col": [
+        "exactly what I had in mind｜正是我原本想的"
+      ],
+      "tip": "原句 the residency I had in mind 中，先行詞 residency 就是心裡設想的事物。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:32:27 · 字幕 562"
+    },
+    {
+      "id": "from-s01e02-565",
+      "w": "theme park attraction",
+      "topic": "culture",
+      "senses": [
+        {
+          "pos": "n.",
+          "zh": "主題樂園的遊樂設施或景點",
+          "en": "a ride, show or other feature that draws visitors to a theme park"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The team designed a new theme park attraction.",
+          "zh": "團隊設計了一項新的主題樂園遊樂設施。"
+        },
+        {
+          "en": "I build theme park attractions.",
+          "zh": "我設計建造主題樂園的遊樂設施。"
+        }
+      ],
+      "col": [
+        "a popular attraction｜熱門景點"
+      ],
+      "tip": "attraction 可以包括表演或展區，範圍比 ride 更廣。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:32:36 · 字幕 565"
+    },
+    {
+      "id": "from-s01e02-566",
+      "w": "roller coaster",
+      "topic": "culture",
+      "senses": [
+        {
+          "pos": "n.",
+          "zh": "雲霄飛車",
+          "en": "a ride in which cars travel fast along a track with steep rises and drops"
+        }
+      ],
+      "ex": [
+        {
+          "en": "We rode the roller coaster twice.",
+          "zh": "我們坐了兩次雲霄飛車。"
+        },
+        {
+          "en": "Roller coasters, drop towers, stuff like that.",
+          "zh": "雲霄飛車、自由落體塔之類的東西。"
+        }
+      ],
+      "col": [
+        "an emotional roller coaster｜情緒大起大落"
+      ],
+      "tip": "也可以比喻短時間內起伏很大的經歷。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:32:38 · 字幕 566"
+    },
+    {
+      "id": "from-s01e02-566-2",
+      "w": "drop tower",
+      "topic": "culture",
+      "senses": [
+        {
+          "pos": "n.",
+          "zh": "自由落體遊樂設施",
+          "en": "an amusement ride that lifts riders up a tower and drops them rapidly"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The drop tower is the tallest ride in the park.",
+          "zh": "自由落體是園區裡最高的遊樂設施。"
+        },
+        {
+          "en": "Roller coasters, drop towers, stuff like that.",
+          "zh": "雲霄飛車、自由落體塔之類的東西。"
+        }
+      ],
+      "col": [
+        "ride a drop tower｜搭乘自由落體"
+      ],
+      "tip": "drop 描述突然下降的動作，tower 指高塔式結構。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:32:38 · 字幕 566"
+    },
+    {
+      "id": "from-s01e02-576",
+      "w": "get banged up",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "口語",
+          "zh": "受了些傷；被撞得傷痕累累",
+          "en": "to get hurt or bruised in an accident"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I got a little banged up playing soccer.",
+          "zh": "我踢足球時碰傷了幾個地方。"
+        },
+        {
+          "en": "You got a little banged up, but...",
+          "zh": "你有點撞傷了，不過……"
+        }
+      ],
+      "col": [
+        "a banged-up knee｜撞傷的膝蓋"
+      ],
+      "tip": "口語常用 a little 淡化傷勢。也可形容車子等物品被撞壞。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:33:04 · 字幕 576"
+    },
+    {
+      "id": "from-s01e02-582",
+      "w": "crayon",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "n.",
+          "zh": "蠟筆",
+          "en": "a colored stick of wax used for drawing"
+        }
+      ],
+      "ex": [
+        {
+          "en": "My son drew a whale with a blue crayon.",
+          "zh": "我兒子用藍色蠟筆畫了一隻鯨魚。"
+        },
+        {
+          "en": "Like when I used to draw with crayons and you would put it on the fridge?",
+          "zh": "就像我以前用蠟筆畫畫，你會把畫貼在冰箱上一樣？"
+        }
+      ],
+      "col": [
+        "draw with crayons｜用蠟筆畫畫"
+      ],
+      "tip": "工具前用 with，泛指用蠟筆畫畫時常用複數 crayons。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:33:31 · 字幕 582–583"
+    },
+    {
+      "id": "from-s01e02-583",
+      "w": "put something on the fridge",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "把東西貼在冰箱上",
+          "en": "to display something on the outside of a refrigerator"
+        }
+      ],
+      "ex": [
+        {
+          "en": "We put her first drawing on the fridge.",
+          "zh": "我們把她的第一張畫貼在冰箱上。"
+        },
+        {
+          "en": "Like when I used to draw with crayons and you would put it on the fridge?",
+          "zh": "就像我以前用蠟筆畫畫，你會把畫貼在冰箱上一樣？"
+        }
+      ],
+      "col": [
+        "stick a note on the fridge｜把便條貼在冰箱上"
+      ],
+      "tip": "圖畫或紙條用 on 表示貼在冰箱外面，in the fridge 才是放進冰箱裡。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:33:31 · 字幕 582–583"
+    },
+    {
+      "id": "from-s01e02-592",
+      "w": "dementia progresses",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "失智症病程進展、逐漸惡化",
+          "en": "the symptoms of dementia develop further over time"
+        }
+      ],
+      "ex": [
+        {
+          "en": "As his dementia progressed, he needed more help at home.",
+          "zh": "隨著失智症病程進展，他在家需要更多協助。"
+        },
+        {
+          "en": "The doctor told us that the dementia was progressing pretty rapidly, but...",
+          "zh": "醫生告訴我們，失智症的病情惡化得相當快，但……"
+        }
+      ],
+      "col": [
+        "progress rapidly｜迅速進展"
+      ],
+      "tip": "progress 作動詞時可描述疾病發展，未必是往好的方向進步。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:34:28 · 字幕 592–593"
+    },
+    {
+      "id": "from-s01e02-597",
+      "w": "put a monitor on someone",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "替某人裝上監測器",
+          "en": "to attach a device to someone to track a condition or activity"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The technician put a heart monitor on me.",
+          "zh": "技術人員替我裝上心臟監測器。"
+        },
+        {
+          "en": "He said, you know, we should make sure to lock the doors at night and... and put a monitor on him, maybe even strap him into bed.",
+          "zh": "他說晚上門得鎖好，還要給他裝個監測器，甚至可能得把他綁在床上。"
+        }
+      ],
+      "col": [
+        "wear a monitor｜戴著監測器"
+      ],
+      "tip": "原劇沒說明是哪一種監測器。monitor 也能當動詞，表示持續監測。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:34:35 · 字幕 595–597"
+    },
+    {
+      "id": "from-s01e02-597-2",
+      "w": "strap someone into something",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "句型",
+          "zh": "用帶子把某人固定在某處",
+          "en": "to secure someone in position with straps"
+        }
+      ],
+      "ex": [
+        {
+          "en": "She strapped her baby into the car seat.",
+          "zh": "她把寶寶固定在汽車安全座椅裡。"
+        },
+        {
+          "en": "He said, you know, we should make sure to lock the doors at night and... and put a monitor on him, maybe even strap him into bed.",
+          "zh": "他說晚上門得鎖好，還要給他裝個監測器，甚至可能得把他綁在床上。"
+        }
+      ],
+      "col": [
+        "strap someone into a seat｜用安全帶把人固定在座位上"
+      ],
+      "tip": "strap 作動詞，into 引出固定就位的位置。原句用 bed 指床位。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:34:35 · 字幕 595–597"
+    },
+    {
+      "id": "from-s01e02-599",
+      "w": "none of which",
+      "topic": "reason",
+      "senses": [
+        {
+          "pos": "關係子句",
+          "zh": "其中沒有一項……",
+          "en": "used to say that something applies to no item in a preceding group"
+        }
+      ],
+      "ex": [
+        {
+          "en": "He offered three dates, none of which worked for me.",
+          "zh": "他提了三個日期，我一個都不行。"
+        },
+        {
+          "en": "None of which we did, of course, because...",
+          "zh": "當然，我們一項都沒做，因為……"
+        }
+      ],
+      "col": [
+        "none of which we did｜其中沒有一件是我們做了的"
+      ],
+      "tip": "which 回指前面提到的事物。正式書寫常用逗號把這個子句接在前句後面。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:34:44 · 字幕 599"
+    },
+    {
+      "id": "from-s01e02-606",
+      "w": "wander out of ...",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "漫無目的地走出……",
+          "en": "to leave a place without a clear plan or direction"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The dog wandered out of the yard.",
+          "zh": "那隻狗溜出了院子。"
+        },
+        {
+          "en": "So, one night, he wanders out of the house, and we didn't even know he was gone at first.",
+          "zh": "有天晚上，他就這樣晃出了家門，我們起初甚至不知道他出去了。"
+        }
+      ],
+      "col": [
+        "wander out of the house｜無意間走出家門"
+      ],
+      "tip": "wander 比 walk 多了沒有明確方向或目的的意味。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:35:05 · 字幕 606–607"
+    },
+    {
+      "id": "from-s01e02-610",
+      "w": "drive out to pick someone up",
+      "topic": "travel",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "特地開車過去接人",
+          "en": "to travel by car to another location to collect someone"
+        }
+      ],
+      "ex": [
+        {
+          "en": "We drove out to pick her up at the farm.",
+          "zh": "我們開車到農場去接她。"
+        },
+        {
+          "en": "We drove out to pick him up and she kept saying, \"Well, how could he do this?\"",
+          "zh": "我們開車到那裡去接他，她一直說：「他怎麼可以這樣做？」"
+        }
+      ],
+      "col": [
+        "pick someone up at the station｜到車站接人"
+      ],
+      "tip": "out 表示從目前所在地往外去，to pick ... up 說明開車去的目的。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:35:21 · 字幕 610–611"
+    },
+    {
+      "id": "from-s01e02-613",
+      "w": "piss someone off",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "惹火某人",
+          "en": "to make someone very angry"
+        }
+      ],
+      "ex": [
+        {
+          "en": "It really pisses me off when people cut in line.",
+          "zh": "有人插隊真的會惹毛我。"
+        },
+        {
+          "en": "And I'm just like, \"Mom, he has dementia. \"He's not trying to fucking piss you off.\"",
+          "zh": "我就說：「媽，他有失智症。他又不是他媽的故意要惹妳生氣。」"
+        }
+      ],
+      "col": [
+        "be pissed off about something｜為某事很火大"
+      ],
+      "tip": "粗俗口語，代名詞放中間。較中性的說法是 annoy someone。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:35:30 · 字幕 612–613"
+    },
+    {
+      "id": "from-s01e02-623",
+      "w": "Can you maybe not ...?",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "口語句型",
+          "zh": "可不可以不要……？",
+          "en": "a request for someone to stop or avoid doing something"
+        }
+      ],
+      "ex": [
+        {
+          "en": "Can you maybe not play music during the call?",
+          "zh": "通話的時候你可不可以先別放音樂？"
+        },
+        {
+          "en": "Can you guys maybe not sit in the middle of the stairs?",
+          "zh": "你們能不能別坐在樓梯正中間？"
+        }
+      ],
+      "col": [
+        "Can we maybe not do this now?｜我們能不能先別在這時候談這件事？"
+      ],
+      "tip": "maybe 可緩和要求，也可能因語氣而帶有不耐煩或挖苦的意味。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:36:10 · 字幕 623"
+    },
+    {
+      "id": "from-s01e02-637",
+      "w": "check on someone",
+      "topic": "social",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "去看看某人是否安好",
+          "en": "to make sure someone is safe or doing well"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I'll check on Grandma after work.",
+          "zh": "我下班後會去看看奶奶好不好。"
+        },
+        {
+          "en": "I'm gonna go check on the boy from the crash.",
+          "zh": "我去看看車禍中那個孩子。"
+        }
+      ],
+      "col": [
+        "go check on the kids｜去看看孩子們的狀況"
+      ],
+      "tip": "check on 的重點是確認近況或安全，口語 go check 相當於 go and check。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:37:23 · 字幕 637"
+    },
+    {
+      "id": "from-s01e02-655",
+      "w": "doze off",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "打瞌睡；不知不覺睡著",
+          "en": "to fall into a light sleep without intending to"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I dozed off halfway through the movie.",
+          "zh": "電影看到一半，我就打起瞌睡了。"
+        },
+        {
+          "en": "You just dozed off. Okay?",
+          "zh": "你只是打了個盹，好嗎？"
+        }
+      ],
+      "col": [
+        "doze off on the couch｜在沙發上睡著"
+      ],
+      "tip": "off 表示進入睡眠的那一刻，常用於短暫或無意間睡著。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:39:05 · 字幕 655"
+    },
+    {
+      "id": "from-s01e02-678",
+      "w": "shard",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "n.",
+          "zh": "玻璃、陶瓷等的尖銳碎片",
+          "en": "a sharp piece of a broken hard material"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I found a shard of glass under the table.",
+          "zh": "我在桌子底下發現一片碎玻璃。"
+        },
+        {
+          "en": "But all she can see are the shards.",
+          "zh": "但她眼中所見的只有玻璃碎片。"
+        }
+      ],
+      "col": [
+        "shards of broken glass｜碎玻璃片"
+      ],
+      "tip": "比 piece 更強調破裂後的尖銳邊緣。前文提到 broken glass，因此可單說 shards。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:41:11 · 字幕 678"
+    },
+    {
+      "id": "from-s01e02-679",
+      "w": "put something back together",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "把某物重新拼好或組裝起來",
+          "en": "to reassemble parts into a whole"
+        }
+      ],
+      "ex": [
+        {
+          "en": "Can you put the clock back together?",
+          "zh": "你能把這座鐘重新組裝起來嗎？"
+        },
+        {
+          "en": "And when she tries to put them back together, they cut into her skin, cutting deeper and deeper, and she bleeds all over the floor.",
+          "zh": "她試著把它們重新拼起來時，碎片割進她的皮膚，越割越深，她的血流得滿地都是。"
+        }
+      ],
+      "col": [
+        "put the pieces back together｜把碎片重新拼起來"
+      ],
+      "tip": "代名詞 it 或 them 放在 put 後，back 表示恢復原狀。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:41:15 · 字幕 679–682"
+    },
+    {
+      "id": "from-s01e02-680",
+      "w": "cut into someone's skin",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "割進某人的皮膚",
+          "en": "to break or press painfully into the surface of someone's skin"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The sharp edge cut into my skin.",
+          "zh": "尖銳的邊緣割進了我的皮膚。"
+        },
+        {
+          "en": "And when she tries to put them back together, they cut into her skin, cutting deeper and deeper, and she bleeds all over the floor.",
+          "zh": "她試著把它們重新拼起來時，碎片割進她的皮膚，越割越深，她的血流得滿地都是。"
+        }
+      ],
+      "col": [
+        "cut deeper into the skin｜割得更深"
+      ],
+      "tip": "into 強調陷入表面或往裡切，和只說 cut the skin 相比更有深度感。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:41:15 · 字幕 679–682"
+    },
+    {
+      "id": "from-s01e02-682",
+      "w": "bleed all over something",
+      "topic": "health",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "流血弄得到處都是",
+          "en": "to get blood on many parts of a surface while bleeding"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I cut my finger and bled all over my shirt.",
+          "zh": "我割傷手指，血把襯衫弄得到處都是。"
+        },
+        {
+          "en": "And when she tries to put them back together, they cut into her skin, cutting deeper and deeper, and she bleeds all over the floor.",
+          "zh": "她試著把它們重新拼起來時，碎片割進她的皮膚，越割越深，她的血流得滿地都是。"
+        }
+      ],
+      "col": [
+        "bleed all over the floor｜血流得滿地都是"
+      ],
+      "tip": "bleed 的過去式和過去分詞都是 bled。all over 指血沾到的範圍。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:41:15 · 字幕 679–682"
+    },
+    {
+      "id": "from-s01e02-685",
+      "w": "make a shape",
+      "topic": "reason",
+      "senses": [
+        {
+          "pos": "搭配",
+          "zh": "構成一個形狀",
+          "en": "to form a particular outline or pattern"
+        }
+      ],
+      "ex": [
+        {
+          "en": "Together the tiles make the shape of a star.",
+          "zh": "這些磁磚拼在一起會形成星形。"
+        },
+        {
+          "en": "She knows there's a shape they used to make.",
+          "zh": "她知道那些碎片以前曾拼成某個形狀。"
+        }
+      ],
+      "col": [
+        "make a heart shape｜排出心形"
+      ],
+      "tip": "原句 a shape they used to make 把 shape 提到前面，used to 表示碎片過去曾構成這個形狀。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:41:40 · 字幕 685"
+    },
+    {
+      "id": "from-s01e02-709",
+      "w": "a chess set",
+      "topic": "culture",
+      "senses": [
+        {
+          "pos": "n.",
+          "zh": "一副西洋棋",
+          "en": "a collection of chess pieces, often with a board"
+        }
+      ],
+      "ex": [
+        {
+          "en": "We bought a wooden chess set at the market.",
+          "zh": "我們在市集買了一副木製西洋棋。"
+        },
+        {
+          "en": "I needed some wood for the new set.",
+          "zh": "我需要一些木頭做新的棋具。"
+        }
+      ],
+      "col": [
+        "a set of chess pieces｜一組西洋棋子"
+      ],
+      "tip": "原句只說 the new set，依前後文指新做的西洋棋具。set 強調整組，piece 指單顆棋子。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:45:02 · 字幕 709"
+    },
+    {
+      "id": "from-s01e02-710",
+      "w": "varnish",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "v.",
+          "zh": "為……上清漆",
+          "en": "to coat a surface with a clear protective finish"
+        }
+      ],
+      "ex": [
+        {
+          "en": "We varnished the wooden shelves last weekend.",
+          "zh": "上週末我們替木架上了清漆。"
+        },
+        {
+          "en": "We never varnished the pieces.",
+          "zh": "我們從沒替棋子上清漆。"
+        }
+      ],
+      "col": [
+        "varnish the wood｜替木頭上清漆"
+      ],
+      "tip": "varnish 可當名詞「清漆」或直接當動詞，原句 pieces 指棋子。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:45:06 · 字幕 710"
+    },
+    {
+      "id": "from-s01e02-714",
+      "w": "soak into something",
+      "topic": "home",
+      "senses": [
+        {
+          "pos": "phr.v.",
+          "zh": "滲入；被……吸收",
+          "en": "to pass into an absorbent material"
+        }
+      ],
+      "ex": [
+        {
+          "en": "The coffee soaked into the carpet.",
+          "zh": "咖啡滲進了地毯。"
+        },
+        {
+          "en": "The blood soaked into the wood.",
+          "zh": "血滲進木頭裡了。"
+        }
+      ],
+      "col": [
+        "soak into the wood｜滲進木頭裡"
+      ],
+      "tip": "液體作主詞時用 soak into。換成吸水的物體作主詞可用 soak up。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:45:26 · 字幕 714"
+    },
+    {
+      "id": "from-s01e02-717",
+      "w": "be down to one's last ...",
+      "topic": "culture",
+      "senses": [
+        {
+          "pos": "句型",
+          "zh": "只剩下最後一個……",
+          "en": "to have only one remaining item of a supply"
+        }
+      ],
+      "ex": [
+        {
+          "en": "I'm down to my last clean shirt.",
+          "zh": "我只剩最後一件乾淨襯衫了。"
+        },
+        {
+          "en": "I'd be down to my last piece, and I'd just keep moving 'round the same three spaces, trying to avoid him.",
+          "zh": "我常常只剩最後一顆棋子，就在那三格裡繞來繞去，想避開他。"
+        }
+      ],
+      "col": [
+        "be down to one's last dollar｜只剩最後一塊錢"
+      ],
+      "tip": "down to 突出數量減少到某個程度。原句 I'd be 表示過去反覆發生的情況。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:45:38 · 字幕 717–719"
+    },
+    {
+      "id": "from-s01e02-718",
+      "w": "space",
+      "topic": "culture",
+      "senses": [
+        {
+          "pos": "n.",
+          "zh": "棋盤或遊戲圖板上的一格",
+          "en": "a marked position on a game board"
+        }
+      ],
+      "ex": [
+        {
+          "en": "Move your piece forward three spaces.",
+          "zh": "把你的棋子往前移三格。"
+        },
+        {
+          "en": "I'd be down to my last piece, and I'd just keep moving 'round the same three spaces, trying to avoid him.",
+          "zh": "我常常只剩最後一顆棋子，就在那三格裡繞來繞去，想避開他。"
+        }
+      ],
+      "col": [
+        "land on the same space｜停在同一格"
+      ],
+      "tip": "遊戲中的 space 是可數名詞。西洋棋棋盤上的格子通常也稱 square。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:45:38 · 字幕 717–719"
+    },
+    {
+      "id": "from-s01e02-725",
+      "w": "take one's time",
+      "topic": "reason",
+      "senses": [
+        {
+          "pos": "慣用語",
+          "zh": "慢慢來；不慌不忙",
+          "en": "to do something without hurrying"
+        }
+      ],
+      "ex": [
+        {
+          "en": "Take your time choosing a color.",
+          "zh": "選顏色可以慢慢來。"
+        },
+        {
+          "en": "It's like they're taking their time, because... because they know there's only so many places we can go.",
+          "zh": "它們似乎不慌不忙，因為……因為它們知道我們能去的地方就那麼多。"
+        }
+      ],
+      "col": [
+        "take one's time over dinner｜慢慢享用晚餐"
+      ],
+      "tip": "對人說 Take your time. 常是體貼地請人別急。描述他人時也可能暗指故意拖延。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:46:00 · 字幕 725–726"
+    },
+    {
+      "id": "from-s01e02-726",
+      "w": "there are only so many ...",
+      "topic": "reason",
+      "senses": [
+        {
+          "pos": "句型",
+          "zh": "能有的……就這麼多",
+          "en": "used to emphasize that the number of options is limited"
+        }
+      ],
+      "ex": [
+        {
+          "en": "There are only so many hours in a day.",
+          "zh": "一天就只有那麼多時間。"
+        },
+        {
+          "en": "It's like they're taking their time, because... because they know there's only so many places we can go.",
+          "zh": "它們似乎不慌不忙，因為……因為它們知道我們能去的地方就那麼多。"
+        }
+      ],
+      "col": [
+        "only so many chances｜機會就那麼多"
+      ],
+      "tip": "only so many 暗示數量有限。原句口語用 there's 接複數 places，正式書寫宜用 there are。",
+      "note": "《夢魘絕鎮》FROM S01E02 · 00:46:00 · 字幕 725–726"
     }
   ]
 }
