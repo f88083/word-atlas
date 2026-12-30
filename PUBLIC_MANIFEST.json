@@ -1,6 +1,6 @@
 {
 "files": 37886,
-"bytes": 727004103,
+"bytes": 727009392,
 "items": [
 {
 "path": ".github/workflows/check.yml",
@@ -189254,23 +189254,23 @@
 },
 {
 "path": "src/lib/text.test.ts",
-"bytes": 1717,
-"sha256": "4d894c4b765cd8f112039289c8e4c18986462342bd149836fc77436059d8b9ac"
+"bytes": 2803,
+"sha256": "3aa7349f89c40c72ad75c4064c6b243a6a1c184a3ae030e66bbb56fee0d4f14a"
 },
 {
 "path": "src/lib/text.ts",
-"bytes": 4905,
-"sha256": "1eb1c0f0ea2e3d8e96651b7c32b0905b65b2a859287ebf51d52c51a7ff737025"
+"bytes": 5563,
+"sha256": "f309896211ce97795e47b55f06da1a4db455bef062855b2ad31ca14e059adca8"
 },
 {
 "path": "src/lib/typing.test.ts",
-"bytes": 4764,
-"sha256": "4c3b9e72eb91bc157460e653e2128d6351562772728f36a391cd89b494547679"
+"bytes": 6295,
+"sha256": "fc8034632424b99a6f601c55bbd40c040dc0ba16c2235da071c7c3ab4286b11d"
 },
 {
 "path": "src/lib/typing.ts",
-"bytes": 2596,
-"sha256": "3c670f23912049767bf60dfb20d62f9a9ba485ef884a6fd7b1e13c1a9857f754"
+"bytes": 3216,
+"sha256": "ed9713b95c0de5c8fba5ca36c69b6bdf51af3ff6a970e70e67d27290029ac29a"
 },
 {
 "path": "src/main.tsx",
@@ -189289,8 +189289,8 @@
 },
 {
 "path": "src/pages/Learn.tsx",
-"bytes": 24189,
-"sha256": "2bff8b47a58821d5e084634b78eb1ced9f8f5221ca8689d69e4f173ddc15b4fa"
+"bytes": 24693,
+"sha256": "6ff7f637eb71217f0bfd68bfdcffcf9bdd2306f5d4b1ffa581156224c5ee6e96"
 },
 {
 "path": "src/pages/Me.tsx",
@@ -189344,13 +189344,13 @@
 },
 {
 "path": "src/store/store.test.ts",
-"bytes": 1302,
-"sha256": "8cc0b49735b0ab47be2bbb68a19fc9d351ed6ad6e363846052e8f452cd62e67c"
+"bytes": 2062,
+"sha256": "afa94373a23995d3358e3f31e726d311696b26f7f9c46125f0893d2614568ecf"
 },
 {
 "path": "src/store/store.ts",
-"bytes": 24299,
-"sha256": "7bf21ed818a514d7a99e7329c499a897f3a25907e6ab30b42cccfb2bd1e0f06a"
+"bytes": 24377,
+"sha256": "0f6e263ebec08bcb3c4a1392c68c2844548ee438c400c44b8845e2e4b9da70e0"
 },
 {
 "path": "src/styles/app.css",
@@ -189404,8 +189404,8 @@
 },
 {
 "path": "src/ui/Speak.tsx",
-"bytes": 1260,
-"sha256": "f3f93131385205b85c750945e0235a5b230c7bbc6882eb6c00c1638d9fe13394"
+"bytes": 1312,
+"sha256": "5968637431ad73384febda4a5f5133062a31030ae1972747b5f14776d01bb88c"
 },
 {
 "path": "src/ui/Splash.tsx",

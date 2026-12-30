@@ -7,6 +7,7 @@ import { burst } from "../lib/burst";
 import { cue } from "../lib/sound";
 import { go } from "../lib/router";
 import { gap, normalize } from "../lib/text";
+import { clampSpellInput } from "../lib/typing";
 import { answer, advance, fallbackListen, gradeFor, reconcileSession, sessionStats, startSession } from "../store/session";
 import { Rating } from "../store/srs";
 import { store, useStore, type ActiveSession, type QuizKind, type Step } from "../store/store";
@@ -167,6 +168,10 @@ function Quiz({ step, session }: { step: Step & { kind: QuizKind }; session: Act
   const busy = useRef(false);
   const initialPending = useRef(!!pending);
   const submitted = useRef(false);
+  const spellInputRef = useRef<HTMLInputElement>(null);
+  const focusSpellInput = useCallback(() => {
+    if (!pending) spellInputRef.current?.focus({ preventScroll: true });
+  }, [pending]);
   const options = useMemo(() => pending?.options ?? (step.options ?? []).flatMap((id) => {
     const option = atlas.byId.get(id);
     return option ? [{ id, label: step.kind === "meaning" ? option.zh : option.word }] : [];
@@ -297,11 +302,11 @@ function Quiz({ step, session }: { step: Step & { kind: QuizKind }; session: Act
           <h2 className="headword" lang="en">{entry.w}</h2>
           {(revealed || pending) && <p>{ref.zh}</p>}
         </div>}
-        {step.kind === "spell" && <SpellPrompt entry={entry} refw={ref} hints={hints} />}
+        {step.kind === "spell" && <SpellPrompt entry={entry} refw={ref} hints={hints} onSpeak={focusSpellInput} />}
       </section>
 
       {step.kind === "spell" ? (
-        <SpellInput entry={entry} pending={pending} hints={hints} onHint={() => setHints((h) => Math.min(entry.w.length - 1, h + 1))} onSubmit={(v) => submit(v, normalize(v) === normalize(entry.w))} />
+        <SpellInput entry={entry} pending={pending} hints={hints} inputRef={spellInputRef} onHint={() => setHints((h) => Math.min(entry.w.length - 1, h + 1))} onSubmit={(v) => submit(v, normalize(v) === normalize(entry.w))} />
       ) : step.kind === "recall" ? (
         <div className="learn-actions">
           {!revealed && !pending && <button className="btn btn-primary" onClick={() => setRevealed(true)}>翻卡</button>}
@@ -340,7 +345,7 @@ function EntryFailure({ error, retry }: { error: string; retry: () => void }) {
   return <div className="learn-actions"><p role="alert">{error}</p><button className="btn btn-ghost" onClick={retry}>重新嘗試</button></div>;
 }
 
-function SpellPrompt({ entry, refw, hints }: { entry: Entry; refw: WordRef; hints: number }) {
+function SpellPrompt({ entry, refw, hints, onSpeak }: { entry: Entry; refw: WordRef; hints: number; onSpeak?: () => void }) {
   const atlas = useAtlas();
   const accent = useStore((s) => s.settings.accent);
   const sentence = entry.ex[0] ? gap(entry.ex[0].en, entry.w) : null;
@@ -359,15 +364,16 @@ function SpellPrompt({ entry, refw, hints }: { entry: Entry; refw: WordRef; hint
             {sentence.after}
           </p>
         )}
-        <Speak url={atlas.audio(entry, accent)} text={entry.w} accent={accent} size="sm" label="聽發音" />
+        <Speak url={atlas.audio(entry, accent)} text={entry.w} accent={accent} size="sm" label="聽發音" onPlay={onSpeak} />
       </div>
     </div>
   );
 }
 
-function SpellInput({ entry, pending, hints, onHint, onSubmit }: { entry: Entry; pending?: { correct: boolean; value: string }; hints: number; onHint: () => void; onSubmit: (v: string) => void }) {
+function SpellInput({ entry, pending, hints, inputRef, onHint, onSubmit }: { entry: Entry; pending?: { correct: boolean; value: string }; hints: number; inputRef?: React.RefObject<HTMLInputElement | null>; onHint: () => void; onSubmit: (v: string) => void }) {
   const [value, setValue] = useState("");
-  const input = useRef<HTMLInputElement>(null);
+  const fallbackRef = useRef<HTMLInputElement>(null);
+  const input = inputRef ?? fallbackRef;
   const target = entry.w;
   const prefix = target.slice(0, hints);
   useEffect(() => {
@@ -375,6 +381,7 @@ function SpellInput({ entry, pending, hints, onHint, onSubmit }: { entry: Entry;
     input.current?.focus();
   }, [hints]); // eslint-disable-line react-hooks/exhaustive-deps
   const shown = pending ? pending.value : value;
+  const shownChars = Array.from(shown);
   return (
     <form
       className="spell"
@@ -385,10 +392,10 @@ function SpellInput({ entry, pending, hints, onHint, onSubmit }: { entry: Entry;
     >
       <div className="slots" aria-hidden="true" onClick={() => input.current?.focus()}>
         {Array.from(target).map((ch, i) => {
-          const typed = shown[i];
+          const typed = shownChars[i];
           const ok = typed !== undefined && typed.toLowerCase() === ch.toLowerCase();
           return (
-            <span key={i} className={`slot ${ch === " " ? "slot-space" : ""} ${typed !== undefined ? (pending ? (ok ? "is-ok" : "is-bad") : "is-filled") : ""} ${!pending && i === shown.length ? "is-caret" : ""}`}>
+            <span key={i} className={`slot ${ch === " " ? "slot-space" : ""} ${typed !== undefined ? (pending ? (ok ? "is-ok" : "is-bad") : "is-filled") : ""} ${!pending && i === shownChars.length ? "is-caret" : ""}`}>
               {pending && !pending.correct ? ch : typed ?? ""}
             </span>
           );
@@ -398,7 +405,7 @@ function SpellInput({ entry, pending, hints, onHint, onSubmit }: { entry: Entry;
         ref={input}
         className="spell-input"
         value={shown}
-        onChange={(e) => !pending && setValue(e.target.value.slice(0, target.length + 6))}
+        onChange={(e) => !pending && setValue(clampSpellInput(e.target.value, target))}
         autoFocus
         autoCapitalize="off"
         autoCorrect="off"
