@@ -91,8 +91,6 @@
 
 | | |
 |---|---|
-| 🎙 **開屏配音** | [「歡迎打開雅思大門」](https://0xlei.tech/words/sfx/splash-voice.mp3)：星塵匯聚成“詞光”，大門打開 |
-| 🌌 **星圖配音** | [「這是你的詞彙星圖。每學會一個詞，就點亮一顆星。」](https://0xlei.tech/words/sfx/voice-galaxy-hello.mp3) |
 | 🎵 **星空音樂** | [一段可無縫循環的原創配樂](https://0xlei.tech/words/sfx/amb-stars.mp3)，預設陪你背詞 |
 | 🌧 **6 段環境聲** | [雨天圖書館](https://0xlei.tech/words/sfx/amb-rain.mp3) · [清晨海岸](https://0xlei.tech/words/sfx/amb-sea.mp3) · [林間早晨](https://0xlei.tech/words/sfx/amb-forest.mp3) · [夜晚壁爐](https://0xlei.tech/words/sfx/amb-fire.mp3) · [遠航船艙](https://0xlei.tech/words/sfx/amb-voyage.mp3) · [安靜咖啡館](https://0xlei.tech/words/sfx/amb-cafe.mp3) |
 | ✨ **介面音效** | 答對、答錯、翻卡、打字、連勝、點亮星星……每個操作都有自己的聲音；讀單詞時背景音會自動壓低 |

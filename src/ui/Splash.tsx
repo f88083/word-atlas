@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { duck, playFile, preloadFiles } from "../lib/sound";
+import { playFile, preloadFiles } from "../lib/sound";
 import { dayKey, store } from "../store/store";
 
 const SEEN_KEY = "word-atlas:splash";
@@ -98,7 +98,7 @@ export function Splash({ onDone, ielts }: { onDone: () => void; ielts: boolean }
   const reduce = typeof matchMedia !== "undefined" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   useEffect(() => {
-    preloadFiles(["splash-voice.mp3", "splash-door.mp3", "splash-burst.mp3"]);
+    preloadFiles(["splash-door.mp3", "splash-burst.mp3"]);
     const t = window.setTimeout(() => setPhase((p) => (p === "gather" ? "ready" : p)), reduce ? 300 : 2100);
     return () => window.clearTimeout(t);
   }, [reduce]);
@@ -216,10 +216,6 @@ export function Splash({ onDone, ielts }: { onDone: () => void; ielts: boolean }
     if (sound && store.get().settings.sfx) {
       void playFile("splash-burst.mp3", 0.55);
       void playFile("splash-door.mp3", 0.6, 0.12);
-      if (ielts) void playFile("splash-voice.mp3", 0.95, 0.35);
-      // Let the welcome line sit above the music that fades in with the doors.
-      duck(true);
-      window.setTimeout(() => duck(false), 3200);
     }
     setPhase("open");
     window.setTimeout(onDone, reduce ? 300 : 1900);

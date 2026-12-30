@@ -1,6 +1,6 @@
 {
-"files": 37887,
-"bytes": 726930534,
+"files": 37886,
+"bytes": 727004103,
 "items": [
 {
 "path": ".github/workflows/check.yml",
@@ -29,8 +29,8 @@
 },
 {
 "path": "data/datasets/english-in-context.json",
-"bytes": 41582,
-"sha256": "2c5fb2ec5aa5971bf2607f947211fbea32d5951f74161dce1c6f54d0f669b439"
+"bytes": 136568,
+"sha256": "17b928d87c84f8c744811bbced345bd27c1c6e4b225bdc645460765639e383e5"
 },
 {
 "path": "data/datasets/toeic.json",
@@ -134,8 +134,8 @@
 },
 {
 "path": "docs/deployment.md",
-"bytes": 687,
-"sha256": "745983f212f25b0ed18c93851cbc6a54b3907401257401a1b5e9af3afe5dbc54"
+"bytes": 759,
+"sha256": "75a4d35babe01fcf029d42398d9fcbca3f92a38551f681668969e26fab626b44"
 },
 {
 "path": "docs/learning-model.md",
@@ -114709,13 +114709,23 @@
 },
 {
 "path": "public/atlas/english-in-context/index.json",
-"bytes": 4525,
-"sha256": "51ed3279946b602a59e4dc6b7cd16311fec17fde7628315d25e1d0c69e04198f"
+"bytes": 13193,
+"sha256": "c2c9bb22e4af06432667a1b4736ef62b25b3ce28dc6b7326f1df83ecc6681a5c"
 },
 {
 "path": "public/atlas/english-in-context/versions/1/entries/0.json",
 "bytes": 31425,
 "sha256": "f55bf5ad87a6c67a1add57d2d6b379983a7506c9362702168d98587ea70937fe"
+},
+{
+"path": "public/atlas/english-in-context/versions/2/entries/0.json",
+"bytes": 69506,
+"sha256": "d0df1a348def503803a3b23276fd49d99a872ece5d143c774709800457cb0c37"
+},
+{
+"path": "public/atlas/english-in-context/versions/2/entries/1.json",
+"bytes": 35092,
+"sha256": "c57ac135ab33871fe04ceebad8ea97d5212468ddcae9a9db9d26a8731a271286"
 },
 {
 "path": "public/atlas/entries/0.json",
@@ -189043,11 +189053,6 @@
 "sha256": "b32b4bd0a4609c2aba01e1ba3e612777b90ce16572452775f9f7565dcb9d7ae4"
 },
 {
-"path": "public/sfx/splash-voice.mp3",
-"bytes": 32972,
-"sha256": "705d9c955356b94ab17b66cc3c398e9ed01156c75949bf9656b55884920ee9bf"
-},
-{
 "path": "public/sfx/start.mp3",
 "bytes": 15090,
 "sha256": "5a8d29d97a08c0aac7e2590b5f38e20c303834613642696789b6d51f9b578441"
@@ -189068,16 +189073,6 @@
 "sha256": "2ca3a6c5c99f9ef50c742d0c179cda07770c8b15d6de8fe8adcf159f7bb1ed9b"
 },
 {
-"path": "public/sfx/voice-galaxy-hello.mp3",
-"bytes": 66860,
-"sha256": "bc5c6205a5e549aee1f73ead8fbf7d502a748b300fc7908a452342a1c10ab070"
-},
-{
-"path": "public/sfx/voice-galaxy-lit.mp3",
-"bytes": 32876,
-"sha256": "69f89acd985d7c9af0fac9eb3e3a725f47747fc1dac81835a6e49c70817875f6"
-},
-{
 "path": "public/sfx/wrong.mp3",
 "bytes": 11328,
 "sha256": "4b662fa70cf811dae9fc5532d644735882a218577e14a86dbe41aff839ea3d76"
@@ -189094,8 +189089,8 @@
 },
 {
 "path": "README.md",
-"bytes": 9316,
-"sha256": "9f47ba5d2a1a49cce8d1ab5412f8b070dcd0045787e4dd21b1f646dbe655fe24"
+"bytes": 9002,
+"sha256": "ce27094877a53f056c06b0efde564f0cb66863352eaa00461ede6d19cd9c4728"
 },
 {
 "path": "scripts/atlas/build_atlas.py",
@@ -189109,8 +189104,8 @@
 },
 {
 "path": "scripts/atlas/build_sfx.py",
-"bytes": 4021,
-"sha256": "ea38c51c7fcc436f41d4ae15404a5bde34723eb28b572be474149427067ffca7"
+"bytes": 3732,
+"sha256": "9b3bd5abab50720cbe67257cb9b2c1190159117d6f0f59729dbbed290456dfae"
 },
 {
 "path": "scripts/atlas/common.py",
@@ -189129,8 +189124,8 @@
 },
 {
 "path": "scripts/atlas/gen_galaxy_audio.sh",
-"bytes": 2087,
-"sha256": "c9707952e052768f9ad0bd9e387ad465c73e57335b8f04a6d533f4dc655a6840"
+"bytes": 1567,
+"sha256": "9a6ff4e9a3d227ccab6a59027d93af5e6f08210d6ed49a54ae01d8265e2b316e"
 },
 {
 "path": "scripts/atlas/gen_images.py",
@@ -189219,8 +189214,8 @@
 },
 {
 "path": "src/galaxy/Galaxy.tsx",
-"bytes": 14451,
-"sha256": "7058cecacce50e19cdd40e3cc59d58890f8b5734c7e73a50533df00cc5fae603"
+"bytes": 13769,
+"sha256": "b65e6ce2e87c1c924c8401f5f36b40fac055a7c260f82663610981d6cd01e141"
 },
 {
 "path": "src/galaxy/layout.ts",
@@ -189414,8 +189409,8 @@
 },
 {
 "path": "src/ui/Splash.tsx",
-"bytes": 9536,
-"sha256": "95eeccac2f69a33e5de78b5e98bc5babf517ec2eddaf1ffc0ac905b06de53b27"
+"bytes": 9294,
+"sha256": "5ae63cb67b31929f9917e93cceb60a60833f5a58bae5db61b088455a62021408"
 },
 {
 "path": "src/ui/Toast.tsx",

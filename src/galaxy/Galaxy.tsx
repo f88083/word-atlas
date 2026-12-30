@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useAtlas } from "../atlas/context";
 import type { WordRef } from "../atlas/types";
 import { openWord } from "../lib/router";
-import { cue, playFile } from "../lib/sound";
+import { cue } from "../lib/sound";
 import { isMastered } from "../store/srs";
 import { store, useStore } from "../store/store";
 import { Illustration } from "../ui/Illustration";
@@ -124,7 +124,7 @@ export function Galaxy({
     eng.setStates(states);
   }, [layout, cards, highlightSet, ignite]);
 
-  // Session summary: stars light up one after another, then a soft voice line.
+  // Session summary: stars light up one after another.
   useEffect(() => {
     const eng = engine.current;
     if (!eng || !ignite || !highlightSet.size) return;
@@ -138,11 +138,7 @@ export function Galaxy({
         if (sfx && k < 12) void cue("ignite");
       }, 1400 + k * 180),
     );
-    const voice = window.setTimeout(() => sfx && void playFile("voice-galaxy-lit.mp3", 0.9), 1600 + ids.length * 180);
-    return () => {
-      timers.forEach(clearTimeout);
-      clearTimeout(voice);
-    };
+    return () => timers.forEach(clearTimeout);
   }, [ignite, highlightSet, layout]);
 
   useEffect(() => {
@@ -153,19 +149,6 @@ export function Galaxy({
       if (store.get().settings.sfx) void cue("fly");
     }
   }, [focus, layout]);
-
-  // First visit to the full galaxy: one quiet sentence explaining what it is.
-  useEffect(() => {
-    if (mode !== "full") return;
-    try {
-      if (localStorage.getItem("word-atlas:galaxy-hello")) return;
-      localStorage.setItem("word-atlas:galaxy-hello", "1");
-    } catch {
-      return;
-    }
-    const t = window.setTimeout(() => store.get().settings.sfx && void playFile("voice-galaxy-hello.mp3", 0.9), 900);
-    return () => clearTimeout(t);
-  }, [mode]);
 
   /* ---------- interaction (full mode) ---------- */
   const drag = useRef<{ x: number; y: number; moved: number; pinch?: number } | null>(null);
