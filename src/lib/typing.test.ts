@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { normalize } from "./text";
-import { clampSpellInput, clean, practiceBatch, same, typingDelta, typingMetrics } from "./typing";
+import { clampSpellInput, clean, practiceBatch, same, settleItem, typingDelta, typingMetrics } from "./typing";
 
 test("typing counts inserted characters and does not reward deletions", () => {
   assert.deepEqual(typingDelta("", "c", "cat"), { total: 1, correct: 1 });
@@ -73,6 +73,18 @@ test("an untouched or subsecond round never reports infinite or misleading WPM",
   assert.deepEqual(typingMetrics(0, 0, 0, 0), { accuracy: 100, wpm: 0 });
   assert.equal(typingMetrics(1, 1, 1, 20).wpm, 0);
   assert.equal(typingMetrics(50, 50, 50, 999).wpm, 0);
+});
+
+test("a word inserted all at once is timed from when it was shown", () => {
+  const word = "schedule";
+  let totals = { typed: 0, correct: 0, accepted: 0, ms: 0, items: 0 };
+  for (let i = 0; i < 10; i++) {
+    const shownAt = i * 3000;
+    const { total, correct } = typingDelta("", word, word);
+    totals = settleItem(totals, { typed: total, correct, shownAt }, word, word, shownAt + 2000);
+  }
+  assert.deepEqual(totals, { typed: 80, correct: 80, accepted: 80, ms: 20000, items: 10 });
+  assert.deepEqual(typingMetrics(totals.correct, totals.typed, totals.accepted, totals.ms), { accuracy: 100, wpm: 48 });
 });
 
 test("normalized ligatures count as the same displayed characters", () => {

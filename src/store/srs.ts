@@ -56,21 +56,33 @@ const fromCard = (c: Card, seen: number): CardState => ({
   seen,
 });
 
+/** ts-fsrs counts days between UTC dates, so give it local clock time: days then turn over at local midnight. */
+const toLocal = (ms: number) => ms - new Date(ms).getTimezoneOffset() * 60000;
+
+/** Scheduler inputs in local clock time. A clock moved back must not put the last review in the future. */
+function localInput(prev: CardState | undefined, now: number) {
+  const at = toLocal(now);
+  const card = prev
+    ? toCard({ ...prev, due: toLocal(prev.due), last: prev.last && Math.min(toLocal(prev.last), at) })
+    : createEmptyCard(new Date(at));
+  return { card, at };
+}
+
 export function review(prev: CardState | undefined, grade: Grade, now: number, retention = 0.9): CardState {
-  const card = prev ? toCard(prev) : createEmptyCard(new Date(now));
-  const next = scheduler(retention).next(card, new Date(now), grade).card;
-  return fromCard(next, prev?.seen ?? now);
+  const { card, at } = localInput(prev, now);
+  const next = fromCard(scheduler(retention).next(card, new Date(at), grade).card, prev?.seen ?? now);
+  return { ...next, due: now + (next.due - at), last: now };
 }
 
 /** Next interval for each grade, for button labels. */
 export function preview(prev: CardState | undefined, now: number, retention = 0.9): Record<Grade, number> {
-  const card = prev ? toCard(prev) : createEmptyCard(new Date(now));
-  const p = scheduler(retention).repeat(card, new Date(now));
+  const { card, at } = localInput(prev, now);
+  const p = scheduler(retention).repeat(card, new Date(at));
   return {
-    [Rating.Again]: p[Rating.Again].card.due.getTime() - now,
-    [Rating.Hard]: p[Rating.Hard].card.due.getTime() - now,
-    [Rating.Good]: p[Rating.Good].card.due.getTime() - now,
-    [Rating.Easy]: p[Rating.Easy].card.due.getTime() - now,
+    [Rating.Again]: p[Rating.Again].card.due.getTime() - at,
+    [Rating.Hard]: p[Rating.Hard].card.due.getTime() - at,
+    [Rating.Good]: p[Rating.Good].card.due.getTime() - at,
+    [Rating.Easy]: p[Rating.Easy].card.due.getTime() - at,
   } as Record<Grade, number>;
 }
 

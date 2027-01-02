@@ -5,7 +5,7 @@ import type { Entry } from "../atlas/types";
 import { play, stopAudio } from "../lib/audio";
 import { cue } from "../lib/sound";
 import { hashSeed } from "../lib/text";
-import { clean, correctCharacterCount, practiceBatch, same, typingDelta, typingMetrics } from "../lib/typing";
+import { clean, practiceBatch, same, settleItem, typingDelta, typingMetrics } from "../lib/typing";
 import { saveTypingRound, useStore, type TypingRound } from "../store/store";
 import { AmbiencePicker } from "../ui/Ambience";
 import { Illustration } from "../ui/Illustration";
@@ -142,7 +142,7 @@ function TypingRound({ mode, entries, onExit, onAgain, onDone }: { mode: Mode; e
   const [i, setI] = useState(0);
   const [value, setValue] = useState("");
   const totals = useRef({ typed: 0, correct: 0, accepted: 0, ms: 0, items: 0 });
-  const item = useRef({ typed: 0, correct: 0 });
+  const item = useRef({ typed: 0, correct: 0, shownAt: 0 });
   const [done, setDone] = useState(false);
   const [saveFailed, setSaveFailed] = useState(false);
   const [locked, setLocked] = useState(false);
@@ -150,7 +150,6 @@ function TypingRound({ mode, entries, onExit, onAgain, onDone }: { mode: Mode; e
   const resetSequence = useStore((s) => s.progress.resetSequence);
   const roundResetSequence = useRef(resetSequence);
   const wasReset = resetSequence !== roundResetSequence.current;
-  const started = useRef<number | null>(null);
   const settling = useRef(false);
   const saving = useRef(false);
   const roundAt = useRef(Date.now());
@@ -167,8 +166,7 @@ function TypingRound({ mode, entries, onExit, onAgain, onDone }: { mode: Mode; e
     setValue("");
     setLocked(false);
     settling.current = false;
-    item.current = { typed: 0, correct: 0 };
-    started.current = null;
+    item.current = { typed: 0, correct: 0, shownAt: performance.now() };
     if (mode === "dictation") void play(atlas.audio(e, "ex"), e.ex[0].en, settings.accent);
     if (mode === "word" && settings.autoplay) void play(atlas.audio(e, settings.accent), e.w, settings.accent);
     return () => stopAudio();
@@ -202,14 +200,7 @@ function TypingRound({ mode, entries, onExit, onAgain, onDone }: { mode: Mode; e
     settling.current = true;
     setLocked(true);
     if (final !== undefined) {
-      const t = totals.current;
-      totals.current = {
-        typed: t.typed + item.current.typed,
-        correct: t.correct + item.current.correct,
-        accepted: t.accepted + correctCharacterCount(final, target),
-        ms: t.ms + (started.current === null ? 0 : performance.now() - started.current),
-        items: t.items + 1,
-      };
+      totals.current = settleItem(totals.current, item.current, final, target, performance.now());
       if (settings.sfx) void cue("correct");
     }
     if (i + 1 >= entries.length) void save();
@@ -218,7 +209,6 @@ function TypingRound({ mode, entries, onExit, onAgain, onDone }: { mode: Mode; e
 
   const onChange = (next: string) => {
     if (settling.current || readOnly) return;
-    if (started.current === null && next) started.current = performance.now();
     const delta = typingDelta(value, next, target);
     if (settings.sfx && delta.total > 0) void cue("key");
     item.current.typed += delta.total;

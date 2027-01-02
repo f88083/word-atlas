@@ -61,6 +61,28 @@ export function typingDelta(previous: string, next: string, target: string) {
   return { total: added.length, correct };
 }
 
+export interface TypingTotals { typed: number; correct: number; accepted: number; ms: number; items: number }
+
+/**
+ * Add a completed item to the round. Time runs from when the item was shown, not from the first
+ * input event: suggestions, swipes and pastes insert a whole word at once and would take no time.
+ */
+export function settleItem(
+  totals: TypingTotals,
+  item: { typed: number; correct: number; shownAt: number },
+  final: string,
+  target: string,
+  now: number,
+): TypingTotals {
+  return {
+    typed: totals.typed + item.typed,
+    correct: totals.correct + item.correct,
+    accepted: totals.accepted + correctCharacterCount(final, target),
+    ms: totals.ms + (now - item.shownAt),
+    items: totals.items + 1,
+  };
+}
+
 /** Standard WPM uses 5 characters per word, not the number of vocabulary cards. */
 export function typingMetrics(
   correctCharacters: number,

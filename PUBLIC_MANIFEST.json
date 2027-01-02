@@ -1,6 +1,6 @@
 {
 "files": 37886,
-"bytes": 727009392,
+"bytes": 727012678,
 "items": [
 {
 "path": ".github/workflows/check.yml",
@@ -189264,13 +189264,13 @@
 },
 {
 "path": "src/lib/typing.test.ts",
-"bytes": 6295,
-"sha256": "fc8034632424b99a6f601c55bbd40c040dc0ba16c2235da071c7c3ab4286b11d"
+"bytes": 6935,
+"sha256": "bf9b7cc5c564130e0ebc2d2a0f8fbde22a333757816b93e3d64ac17ea2b9d1a7"
 },
 {
 "path": "src/lib/typing.ts",
-"bytes": 3216,
-"sha256": "ed9713b95c0de5c8fba5ca36c69b6bdf51af3ff6a970e70e67d27290029ac29a"
+"bytes": 3976,
+"sha256": "bd640c2d6dbb23b5afc20cd2c82bbc3dbc61c0ae353bdb1f9e86526ab6f9b14b"
 },
 {
 "path": "src/main.tsx",
@@ -189304,8 +189304,8 @@
 },
 {
 "path": "src/pages/Practice.tsx",
-"bytes": 14741,
-"sha256": "7b88e3a5b2fe44fdd049417a73840a43982ec3bd44ae4e467ad7fee785ac484e"
+"bytes": 14357,
+"sha256": "9c2ac4d547bec7adb884f28199b8958fbfda722d7b8ed8576c56d9ef824417b9"
 },
 {
 "path": "src/pages/Today.tsx",
@@ -189334,13 +189334,13 @@
 },
 {
 "path": "src/store/srs.test.ts",
-"bytes": 1300,
-"sha256": "50ed7fcfdacf0b16708906b343a245dd9216431abbff8f6baa73cd60a2588235"
+"bytes": 2985,
+"sha256": "85f2cb4988eb6514bef9a2367cd7f4ed5da8a99c72985779c2a592a4d2337922"
 },
 {
 "path": "src/store/srs.ts",
-"bytes": 3265,
-"sha256": "5d6d1a7a43774e3cb1c8ba9b557a0d3c94403d412785b5e335ec7fd7857f47aa"
+"bytes": 3850,
+"sha256": "695ea2f69832e37faaec3cb5e9d9a5a4ddc2b5ed69beab082408a48605b4e0b9"
 },
 {
 "path": "src/store/store.test.ts",
