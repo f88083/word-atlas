@@ -8,7 +8,7 @@ import { cue } from "../lib/sound";
 import { go } from "../lib/router";
 import { gap, normalize } from "../lib/text";
 import { clampSpellInput } from "../lib/typing";
-import { answer, advance, fallbackListen, gradeFor, reconcileSession, sessionStats, startSession } from "../store/session";
+import { answer, advance, fallbackListen, gradeFor, reconcileSession, sessionStats, startSession, stepTimer } from "../store/session";
 import { Rating } from "../store/srs";
 import { store, useStore, type ActiveSession, type QuizKind, type Step } from "../store/store";
 import { EntryView, Highlight } from "../ui/EntryView";
@@ -106,8 +106,14 @@ function Runner({ session }: { session: ActiveSession }) {
 }
 
 function useStepTimer() {
-  const t = useRef(performance.now());
-  return () => (performance.now() - t.current) / 1000;
+  const [timer] = useState(() => stepTimer(performance.now(), document.hidden));
+  useEffect(() => {
+    const sync = () => timer.setHidden(document.hidden, performance.now());
+    sync();
+    document.addEventListener("visibilitychange", sync);
+    return () => document.removeEventListener("visibilitychange", sync);
+  }, [timer]);
+  return () => timer.elapsed(performance.now()) / 1000;
 }
 
 function Intro({ step, session }: { step: Step; session: ActiveSession }) {

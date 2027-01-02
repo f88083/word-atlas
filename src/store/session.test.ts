@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { Atlas, WordRef } from "../atlas/types";
-import { buildSession, distractors, reconcileSession } from "./session";
+import { buildSession, distractors, gradeFor, reconcileSession, stepTimer } from "./session";
 import { defaultSettings, emptyProgress, type ActiveSession } from "./store";
 import { Rating } from "./srs";
 import { MEDIA } from "../atlas/types";
@@ -71,4 +71,28 @@ test("refresh retains recorded answers for still valid options and skips graded 
   assert.deepEqual(resumed?.steps, [{ id: next.id, kind: "intro" }]);
   assert.equal(resumed?.pending, undefined);
   assert.equal(resumed?.graded[book.id], Rating.Good);
+});
+
+test("time in the background does not turn a quick answer into Hard", () => {
+  const timer = stepTimer(1000, false);
+  timer.setHidden(true, 4000);
+  assert.equal(timer.elapsed(50000), 3000);
+  timer.setHidden(false, 64000);
+  assert.equal(timer.elapsed(65000), 4000);
+  assert.equal(gradeFor("meaning", true, timer.elapsed(65000), false), Rating.Good);
+});
+
+test("thinking with the question on screen still counts as slow", () => {
+  const timer = stepTimer(0, false);
+  assert.equal(gradeFor("meaning", true, timer.elapsed(10000), false), Rating.Hard);
+});
+
+test("a step opened in the background starts timing once it is visible, and repeated events are ignored", () => {
+  const timer = stepTimer(0, true);
+  assert.equal(timer.elapsed(5000), 0);
+  timer.setHidden(false, 5000);
+  timer.setHidden(false, 6000);
+  timer.setHidden(true, 7000);
+  timer.setHidden(true, 9000);
+  assert.equal(timer.elapsed(20000), 2000);
 });

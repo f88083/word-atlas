@@ -1,6 +1,6 @@
 {
 "files": 37886,
-"bytes": 727012678,
+"bytes": 727014375,
 "items": [
 {
 "path": ".github/workflows/check.yml",
@@ -189289,8 +189289,8 @@
 },
 {
 "path": "src/pages/Learn.tsx",
-"bytes": 24693,
-"sha256": "6ff7f637eb71217f0bfd68bfdcffcf9bdd2306f5d4b1ffa581156224c5ee6e96"
+"bytes": 25006,
+"sha256": "5b52abfcdeef3581e0a44f5125c82e8da781bc6b4d2cc76606d9fef9ffa1c060"
 },
 {
 "path": "src/pages/Me.tsx",
@@ -189324,13 +189324,13 @@
 },
 {
 "path": "src/store/session.test.ts",
-"bytes": 3944,
-"sha256": "8a7a4b41ec7b17e831c013ed348cdeb1e7707f06913ec5eadedb2f0b9ba1adcb"
+"bytes": 4817,
+"sha256": "d67c6cb5dbf7ff1c6a219143abaf466c3af1a050a586b450f1f93d01ec4bb9dd"
 },
 {
 "path": "src/store/session.ts",
-"bytes": 12750,
-"sha256": "afd6ece76d3bd1a2f01bfece7a54e01bcb5d3e8409fbe70ecae3c3ade856bdc9"
+"bytes": 13261,
+"sha256": "d5e44fab7c6ae5df07883defff9467147f9ddb57d904f236d3d42083c5411135"
 },
 {
 "path": "src/store/srs.test.ts",

@@ -181,6 +181,21 @@ export function fallbackListen(atlas: Atlas, session: ActiveSession) {
   }, atlas.id, `listen:${session.id}:${session.index}`);
 }
 
+/** Milliseconds a step has been on screen. Time in the background is left out, so stepping away is not graded as slow. */
+export function stepTimer(now: number, hidden: boolean) {
+  let shown = 0;
+  let since = hidden ? null : now;
+  const elapsed = (at: number) => shown + (since === null ? 0 : at - since);
+  return {
+    elapsed,
+    setHidden(next: boolean, at: number) {
+      if (next === (since === null)) return;
+      shown = elapsed(at);
+      since = next ? null : at;
+    },
+  };
+}
+
 export function gradeFor(kind: QuizKind, correct: boolean, ms: number, hinted: boolean): Grade {
   if (!correct) return Rating.Again;
   if (kind === "recall") return Rating.Good;
